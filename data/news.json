@@ -1,7 +1,25 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "note": "每天从公开订阅源更新 5 条。只收一体机、手机盒子和 AR 眼镜，不含显卡。X 的读取接口不开放，所以没有接 X。",
   "items": [
+    {
+      "title": "报告：AR眼镜迈向规模化发展 AI生态整合与供应链革新驱动市场增长",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1BVWRPQk43ZF80OXlNZTFuck9HdDUzdk9kSmRCanVPd1ZXWEpkc3MzbW9sX2xONG5SeVFPLUIwa0p4WDFOMXFPZmM1b3ZocXNyLWx3QTdaRDFDc1l2dEZFdw?oc=5",
+      "source": "证券之星",
+      "published": "2026-11-30"
+    },
+    {
+      "title": "视觉处理AI SoC厂商酷芯微电子启动港股招股，2025年AR眼镜市场排名第二，预计12月8日上市",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE96VHl4LVVrd0wwVlVOOFMtZzMzV1VjVkRmckFFTkloS0VYOU9DVlg3aFhhVVlWWGhKRkdBbThoWEpEVGRabUg3ZUxiWQ?oc=5",
+      "source": "VR陀螺",
+      "published": "2026-11-30"
+    },
+    {
+      "title": "Meta黑五促销：Ray-Ban Meta Gen 2等AI眼镜降25%，Quest 3S降15%至296.99美元",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObFdkNDFNaWFrY0NlVHVOZkZ2SU5LOGxvTGVGU25GRlVSd2dUaWEtMFplTGRMSEY1bUpkQ0E5ZUhpZXhiVlFvaWNMUjN0YW9hT014VlZ3Vm93cmp4SFNPNGJ2QXljV3RySl9PbnY0cWJjR2RjREVKUm9xejZ6Q1dOZHV6bFZMeWlV?oc=5",
+      "source": "Sohu",
+      "published": "2026-11-30"
+    },
     {
       "title": "风语筑：已针对Rokid AR眼镜进行测试和内容开发 但尚未投入使用",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5IdVhpdmF3X0JPRXV6UXFFVWV5T0RDeUhIS01DUUxpWXVJQlNZU2ZHb1F5UlBDV0psN3l3TFhCemtxWDJBdmpCS0Ixd2FZY0hYMDZzcGMtdWszTENBakhuTjRNcUh5WGV5M0E?oc=5",
@@ -9,28 +27,10 @@
       "published": "2026-11-28"
     },
     {
-      "title": "AR眼镜关键部件发现新材料，有望薄至石英的1/120",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5fT0VlbVpUbkZfOFZ4V0dKTmhPc3dfRWt2Z1BxdXhGQXhwTVhZVHFuYmpHOEdKeFhCcEpFTTgyVWdxZWpoQ2R3ZWxmUWU?oc=5",
-      "source": "凤凰网科技",
-      "published": "2026-11-28"
-    },
-    {
       "title": "把一块巨幕装进眼镜，VITURE如何走向全球？",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdWRzLVZfY3JId0JHQ3BGQmxzRXRHeVZLaWFlaDF4cFdPb0FtZjg3OWk4Y2xQaFlVOWNsdURQN2N0ZVBWYVp3bE9OZ09VdkdsTmNOVnowOEpjX1BfSG83aFoyc05EYmplaUdFTXVPRVFDR3l6MDlaTlFjdTVvbld6Q0JaRjY5UFBPX3B2cw?oc=5",
       "source": "Sohu",
       "published": "2026-11-27"
-    },
-    {
-      "title": "定档12月2日，PICO Space Pro即将发布",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeVRTMHh6emhMdmNBbDBpejJJLXg1RFo1QndaeW41bXlWUFpTV0FpZEphTGx1LWNaUGZjMmpiYmdnOFJndjhfakxIUmRUcFk0QmlrTU9DeEE0Q0IxSndsMHFtLWJtcGJJQWVWS1U4S3hLMkVxY3dpTTlNR3prQ2hScEdvX3hDX3Nt?oc=5",
-      "source": "Sohu",
-      "published": "2026-11-25"
-    },
-    {
-      "title": "PICO Space Pro新品发布会定档12月2日，京东/天猫预约同步开启",
-      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9mYWN1cnkyZVlhWngwa0l0eTNkb3BMT1daYlBWTzRzM2JvRHJzRDN6X1U5dUhGVHhiM0hnNl8yNHpObVk?oc=5",
-      "source": "Nweon",
-      "published": "2026-11-25"
     }
   ]
 }
