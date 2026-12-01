@@ -1,17 +1,29 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-02",
   "note": "每天从公开订阅源更新 5 条。只收一体机、手机盒子和 AR 眼镜，不含显卡。X 的读取接口不开放，所以没有接 X。",
   "items": [
     {
-      "title": "报告：AR眼镜迈向规模化发展 AI生态整合与供应链革新驱动市场增长",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1BVWRPQk43ZF80OXlNZTFuck9HdDUzdk9kSmRCanVPd1ZXWEpkc3MzbW9sX2xONG5SeVFPLUIwa0p4WDFOMXFPZmM1b3ZocXNyLWx3QTdaRDFDc1l2dEZFdw?oc=5",
-      "source": "证券之星",
-      "published": "2026-11-30"
+      "title": "VITURE登上亚马逊黑五15国畅销榜，XR眼镜加速渗透多元场景",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTE9CRFJNQW54bUJwMF85R0tSeGlzRlNXSEpLSFNPR2l0NkJHTkJJZ0NtcnRQZlpBUGV4U21XanQwS25lNEpEUW91WEFBVnhoQm1SNXdYYjhOaDdmOEkyQzZSSExfM1JRd2NuVXpuNEw1RUJkSndZcy1qQlNZbk5yY2tTT1Jyd1dvSy1uSjRB?oc=5",
+      "source": "Sohu",
+      "published": "2026-12-01"
     },
     {
-      "title": "视觉处理AI SoC厂商酷芯微电子启动港股招股，2025年AR眼镜市场排名第二，预计12月8日上市",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE96VHl4LVVrd0wwVlVOOFMtZzMzV1VjVkRmckFFTkloS0VYOU9DVlg3aFhhVVlWWGhKRkdBbThoWEpEVGRabUg3ZUxiWQ?oc=5",
+      "title": "霸榜15国黑五、旗舰全线进驻Best Buy，VITURE凭什么稳坐欧美 XR 眼镜第一？",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE96aXhncVQzWDMxMXJ0UmJWa1VXS2tfb3dCbUpreE02R3BGTk8tUkFER3EtZkp5Qmp0Vnozc0N3bV9GRU9kYzJXYzVaREt0ZFNGNFBrcUx3QWt4UDB3NmZoWEtUOUdyRnZpRzJjSEluRzM?oc=5",
+      "source": "新浪网",
+      "published": "2026-12-01"
+    },
+    {
+      "title": "TrendForce称2026年全球AR眼镜出货量将达131万台，2030年有望增至3211万台",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE15NDlHdWZuY3hfNmdXRlVhZHhYS1B0dV9zc3MxWWt0RHcxMmFybGVQYlh5WENqZUY4TDNacElCdU5Ecm1aVDU2dmhWcw?oc=5",
       "source": "VR陀螺",
+      "published": "2026-12-01"
+    },
+    {
+      "title": "Pico’s Next VR Headset Reportedly Leaks (again) Ahead of Expected December Launch",
+      "url": "https://roadtovr.com/pico-space-pro-vr-image-leak-dec-2026/",
+      "source": "Road to VR",
       "published": "2026-11-30"
     },
     {
@@ -19,18 +31,6 @@
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObFdkNDFNaWFrY0NlVHVOZkZ2SU5LOGxvTGVGU25GRlVSd2dUaWEtMFplTGRMSEY1bUpkQ0E5ZUhpZXhiVlFvaWNMUjN0YW9hT014VlZ3Vm93cmp4SFNPNGJ2QXljV3RySl9PbnY0cWJjR2RjREVKUm9xejZ6Q1dOZHV6bFZMeWlV?oc=5",
       "source": "Sohu",
       "published": "2026-11-30"
-    },
-    {
-      "title": "风语筑：已针对Rokid AR眼镜进行测试和内容开发 但尚未投入使用",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5IdVhpdmF3X0JPRXV6UXFFVWV5T0RDeUhIS01DUUxpWXVJQlNZU2ZHb1F5UlBDV0psN3l3TFhCemtxWDJBdmpCS0Ixd2FZY0hYMDZzcGMtdWszTENBakhuTjRNcUh5WGV5M0E?oc=5",
-      "source": "TradingView",
-      "published": "2026-11-28"
-    },
-    {
-      "title": "把一块巨幕装进眼镜，VITURE如何走向全球？",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdWRzLVZfY3JId0JHQ3BGQmxzRXRHeVZLaWFlaDF4cFdPb0FtZjg3OWk4Y2xQaFlVOWNsdURQN2N0ZVBWYVp3bE9OZ09VdkdsTmNOVnowOEpjX1BfSG83aFoyc05EYmplaUdFTXVPRVFDR3l6MDlaTlFjdTVvbld6Q0JaRjY5UFBPX3B2cw?oc=5",
-      "source": "Sohu",
-      "published": "2026-11-27"
     }
   ]
 }
