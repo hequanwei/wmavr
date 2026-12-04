@@ -1,11 +1,17 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "note": "每天从公开订阅源更新 5 条。只收一体机、手机盒子和 AR 眼镜，不含显卡。X 的读取接口不开放，所以没有接 X。",
   "items": [
     {
-      "title": "PICO Space Pro 正式发布，分体式架构赋能全新空间智能体验",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1nbGRWT3lwVXdTb0VYd016M2J0UzFqNHBDSFNXOFlpbG5wSTZDOTZDUDZoX3ducDd3NGF2aHZGNGZkWV9zU256Uy1rZnVwckNGNzg4bVlNUWQ4MU04Ykh1Q3o3V2xDNjV3SDlLVTQ3VnkxeU8zMzlj?oc=5",
-      "source": "雷峰网",
+      "title": "对标Vision Pro、压上自研芯片，PICO Space Pro逆周期登场：苹果、Meta之外，字节试图重做空间计算",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1MSG0tY19PLUlLM1ZKeXE0OGNPR2M0dzlTVXlfejN2eHR4MU94R1R5V3Mwc2lXNDg2SW0zN0l1UXR5Ui13QTZycA?oc=5",
+      "source": "凤凰网",
+      "published": "2026-12-04"
+    },
+    {
+      "title": "​PICO Space Pro发布：头显更轻了，戴上它能做什么？",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBiU1NpN19EWUdNRzh1aG5nZWY1d09lTm9XQWNXTmFtZmliUnZ4TEZ1TFUwSmYzeEI5LTVYRFFRSVVQWEtfQXlHWjJyZjlHak0?oc=5",
+      "source": "热点科技",
       "published": "2026-12-03"
     },
     {
@@ -25,12 +31,6 @@
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1DSlU0NkpHRktoZndTVjJ3Mlctck50cVRSVVB6QjhKMzAwRFBDWUVwUEE3UkNRR205d0xoZTdUenZ6MXdGWXJCMXE5b1M?oc=5",
       "source": "凤凰网科技",
       "published": "2026-12-02"
-    },
-    {
-      "title": "Pico’s Next VR Headset Reportedly Leaks (again) Ahead of Expected December Launch",
-      "url": "https://roadtovr.com/pico-space-pro-vr-image-leak-dec-2026/",
-      "source": "Road to VR",
-      "published": "2026-11-30"
     }
   ]
 }
