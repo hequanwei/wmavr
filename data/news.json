@@ -1,12 +1,18 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "note": "每天从公开订阅源更新 5 条。只收一体机、手机盒子和 AR 眼镜，不含显卡。X 的读取接口不开放，所以没有接 X。",
   "items": [
     {
-      "title": "深度丨PICO发布新品，探索智能空间计算的新尝试",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUDhKalkwQUJvN3dIcjF2VVFkV241b21Ud21RbktCak50UWVqUnhMTUJWTDhZcjRWaEJQUk9vUTVzUFlNamY4dzBlR2Z6dUtuZ1U2R1k5NzFwQlNlc0xGMy1zTVNrY3E0WkRkbThIOGMyaTZnLXJuTlFMb3BqVWl1RWdDVm0tWFRCUnhsdQ?oc=5",
+      "title": "【歌尔代工、视涯供屏，字节PICO 旗舰头显发布，定价 15999 元】PjTime.COM 新品快讯",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9WNlFzWEtIN2FUX1Q2RHE2MHZfZjI3clBXNE9CR3FUVnRFdGlwelh3aWlrdHE2YUFUa0NPU0pFdVk5MWVnSnFsalZKMDlrMjl2WTcyMmk1MXBDTVRr?oc=5",
+      "source": "投影时代",
+      "published": "2026-12-06"
+    },
+    {
+      "title": "PICO发布全新 MR 旗舰产品 PICO Space Pro，构建全新空间智能体验",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVWZjbVBua3ZWS0twd2pvbU1nVlpiSG1hQlNKWEVLMjVSTEFvbEVDOTltb2Z4Rll2MVJyMWJNc1lYSlJGSFlqaTFHNFllNXAzQnVHR1RDY1VPX0FlVU5PWFhvLU9yb0N3SDNkTDczWVJKazFLejZQaUE4UEhRZjFyRDBDYXpiaXgx?oc=5",
       "source": "Sohu",
-      "published": "2026-12-04"
+      "published": "2026-12-05"
     },
     {
       "title": "对标Vision Pro、压上自研芯片，PICO Space Pro逆周期登场：苹果、Meta之外，字节试图重做空间计算",
@@ -18,12 +24,6 @@
       "title": "Pico’s Vision Pro Competitor Launches Outside of China Next Year, Likely Priced Over $2,000",
       "url": "https://roadtovr.com/pico-space-pro-launch-date-specs-price/",
       "source": "Road to VR",
-      "published": "2026-12-02"
-    },
-    {
-      "title": "15999元：PICO Space Pro头显发布，头戴仅重264g",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB4cEdTRHNIWkdhd2o3TTJNbmlSR3BObngyd1pKeENYS2N2YkxJTTFMN25feS1QTk5EeDFKbUhiQ2x5T2ZfTkhmZDJBbXQ?oc=5",
-      "source": "凤凰网科技",
       "published": "2026-12-02"
     },
     {
