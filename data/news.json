@@ -1,18 +1,24 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "note": "每天从公开订阅源更新 5 条。只收一体机、手机盒子和 AR 眼镜，不含显卡。X 的读取接口不开放，所以没有接 X。",
   "items": [
+    {
+      "title": "TOZO面向年末出行季推介XR眼镜VIZO Z1 Pro，支持1800尼特亮度及600度近视调节",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAtVk1NOG1tR1poVUFpSVNfMGRXN2czNVhRaHhnTDl6dy1JTXpxMTNaU3V5SzdjZl9yZGJiRG1BNUJXcDZyS3ZFbk5rZw?oc=5",
+      "source": "VR陀螺",
+      "published": "2026-12-07"
+    },
+    {
+      "title": "PICO新掌门，开售万元头显",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5IM1NFSkRIYVRXeHBQd1d4NFVLbDVfekxEV09NNmlTX0RlZkV6TU1SaVJITk5uWm5GNjQxRjQ1dmRrbzh1b1lvWGZDcWh6TERyZmNzSkg4aGZ2MENJLTVHMjNqRmpmZw?oc=5",
+      "source": "东方财富网",
+      "published": "2026-12-07"
+    },
     {
       "title": "【歌尔代工、视涯供屏，字节PICO 旗舰头显发布，定价 15999 元】PjTime.COM 新品快讯",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9WNlFzWEtIN2FUX1Q2RHE2MHZfZjI3clBXNE9CR3FUVnRFdGlwelh3aWlrdHE2YUFUa0NPU0pFdVk5MWVnSnFsalZKMDlrMjl2WTcyMmk1MXBDTVRr?oc=5",
       "source": "投影时代",
       "published": "2026-12-06"
-    },
-    {
-      "title": "PICO发布全新 MR 旗舰产品 PICO Space Pro，构建全新空间智能体验",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVWZjbVBua3ZWS0twd2pvbU1nVlpiSG1hQlNKWEVLMjVSTEFvbEVDOTltb2Z4Rll2MVJyMWJNc1lYSlJGSFlqaTFHNFllNXAzQnVHR1RDY1VPX0FlVU5PWFhvLU9yb0N3SDNkTDczWVJKazFLejZQaUE4UEhRZjFyRDBDYXpiaXgx?oc=5",
-      "source": "Sohu",
-      "published": "2026-12-05"
     },
     {
       "title": "对标Vision Pro、压上自研芯片，PICO Space Pro逆周期登场：苹果、Meta之外，字节试图重做空间计算",
@@ -24,12 +30,6 @@
       "title": "Pico’s Vision Pro Competitor Launches Outside of China Next Year, Likely Priced Over $2,000",
       "url": "https://roadtovr.com/pico-space-pro-launch-date-specs-price/",
       "source": "Road to VR",
-      "published": "2026-12-02"
-    },
-    {
-      "title": "字节跳动旗下头显PICO Space Pro发布：首销13499元，头戴本体仅264克",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9LdTNONC1QeGFIUmtaamtUVlZfZnplMGtuM01Xd0hKaDloTG1GX2VNRjY2MjBaZ0VNc05FSHNpZjJUejBwYVQ3NFRTaWI?oc=5",
-      "source": "凤凰网科技",
       "published": "2026-12-02"
     }
   ]
