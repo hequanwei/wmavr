@@ -1,16 +1,28 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "note": "每天从公开订阅源更新 5 条。只收一体机、手机盒子和 AR 眼镜，不含显卡。X 的读取接口不开放，所以没有接 X。",
   "items": [
     {
-      "title": "TOZO面向年末出行季推介XR眼镜VIZO Z1 Pro，支持1800尼特亮度及600度近视调节",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAtVk1NOG1tR1poVUFpSVNfMGRXN2czNVhRaHhnTDl6dy1JTXpxMTNaU3V5SzdjZl9yZGJiRG1BNUJXcDZyS3ZFbk5rZw?oc=5",
-      "source": "VR陀螺",
+      "title": "恒玄科技：BES2800系列芯片已导入雷鸟、Rokid等智能眼镜领域客户",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9rVjlYWVliSzJ6N09SbjBEQ3lzVEtPWFVCTHdkNi1xSEdQN2xWcTBBVW1KRktGLUlTcGFvR3RGMkJVUVRsbXhjYldsTmFXakFORmk5d2tCODBuY1BCak9WOQ?oc=5",
+      "source": "证券之星",
+      "published": "2026-12-08"
+    },
+    {
+      "title": "雷鸟创新跻身全球科技独角兽，成首个出货破百万台的中国AR眼镜品牌",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB6QmktSXl5Q0ZiUHBVVmNvamppY1p5TmJoZWRNZmtwSFE3dkh0OFlkOVk2R2RoblExVjNNZEtLUDJ3QTFpaGV2S0xOQzlmZ2ZEUG5YcmNPdDF2ZGlsVUE?oc=5",
+      "source": "SmartHey",
+      "published": "2026-12-08"
+    },
+    {
+      "title": "基于视网膜扫描增强现实（AR）眼镜的院外微视野检查用于年龄相关性黄斑变性（AMD）监测：一项概念验证研究",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1UUjNGTkNCbHlTRV9UcEFXeV9HYkhLTXVHRlhVREVNYWlTNzV0dFpxSXRIVE5ZSkYtenoxNUV4MnB1dEZJYXVZS1R3YUozZHhDU1hpRl9iaEVxNkVUeXNWbnVETVdLZVowVUpUOHNR?oc=5",
+      "source": "生物通",
       "published": "2026-12-07"
     },
     {
       "title": "PICO新掌门，开售万元头显",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5IM1NFSkRIYVRXeHBQd1d4NFVLbDVfekxEV09NNmlTX0RlZkV6TU1SaVJITk5uWm5GNjQxRjQ1dmRrbzh1b1lvWGZDcWh6TERyZmNzSkg4aGZ2MENJLTVHMjNqRmpmZw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9DR0N4TVFhMk12NnAwMno2YUpodHFpTzVKVXptSVVySVVINlpERjdoU2lkYUNJUGkwWnB3cExSZDNSTGNKdC1nY0FtSkNOMGdBdF9ZdmQtZE1pcEpWalNhWg?oc=5",
       "source": "东方财富网",
       "published": "2026-12-07"
     },
@@ -19,18 +31,6 @@
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9WNlFzWEtIN2FUX1Q2RHE2MHZfZjI3clBXNE9CR3FUVnRFdGlwelh3aWlrdHE2YUFUa0NPU0pFdVk5MWVnSnFsalZKMDlrMjl2WTcyMmk1MXBDTVRr?oc=5",
       "source": "投影时代",
       "published": "2026-12-06"
-    },
-    {
-      "title": "对标Vision Pro、压上自研芯片，PICO Space Pro逆周期登场：苹果、Meta之外，字节试图重做空间计算",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1aT0FhSmZvVk1MQlBPVEpWWlhUb1N1cWNNT2YyZHkzbVdIVFdhdmhKTndBTTZRdHAwY2UyQzhPeHk4LVRXb0p0emhTdGQ?oc=5",
-      "source": "凤凰网",
-      "published": "2026-12-04"
-    },
-    {
-      "title": "Pico’s Vision Pro Competitor Launches Outside of China Next Year, Likely Priced Over $2,000",
-      "url": "https://roadtovr.com/pico-space-pro-launch-date-specs-price/",
-      "source": "Road to VR",
-      "published": "2026-12-02"
     }
   ]
 }
