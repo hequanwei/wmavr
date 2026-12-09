@@ -1,11 +1,17 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "note": "每天从公开订阅源更新 5 条。只收一体机、手机盒子和 AR 眼镜，不含显卡。X 的读取接口不开放，所以没有接 X。",
   "items": [
     {
+      "title": "49克的眼镜如何玩出新花样？乐奇Rokid江西首店落子南昌背后",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1tdzVmSlR5T09xTHNjcWJFMTRwcV82dXZuZ1ZPb3JjQlJvR3hwbkpLbDFVTmJiMDl0RDNKb3VBMjRBbnF0dUI3RzVB?oc=5",
+      "source": "凤凰网江西",
+      "published": "2026-12-09"
+    },
+    {
       "title": "恒玄科技：BES2800系列芯片已导入雷鸟、Rokid等智能眼镜领域客户",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9rVjlYWVliSzJ6N09SbjBEQ3lzVEtPWFVCTHdkNi1xSEdQN2xWcTBBVW1KRktGLUlTcGFvR3RGMkJVUVRsbXhjYldsTmFXakFORmk5d2tCODBuY1BCak9WOQ?oc=5",
-      "source": "证券之星",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5hYml4aGg4LUllQklPdWZwUDZudkxMZ2JDOEJSNVFnRlo4QnIyeGhIVWVFVjJaT1Z6em93RmI0eEdpWmc2OFFnazA2MA?oc=5",
+      "source": "新浪网",
       "published": "2026-12-08"
     },
     {
@@ -15,22 +21,16 @@
       "published": "2026-12-08"
     },
     {
-      "title": "基于视网膜扫描增强现实（AR）眼镜的院外微视野检查用于年龄相关性黄斑变性（AMD）监测：一项概念验证研究",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1UUjNGTkNCbHlTRV9UcEFXeV9HYkhLTXVHRlhVREVNYWlTNzV0dFpxSXRIVE5ZSkYtenoxNUV4MnB1dEZJYXVZS1R3YUozZHhDU1hpRl9iaEVxNkVUeXNWbnVETVdLZVowVUpUOHNR?oc=5",
-      "source": "生物通",
+      "title": "VR游戏周报丨PICO新一代MR头显发布；《Synth Riders》开发商再裁员",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ET2t6TE9ERUZmcTRFOC1FZU92dVc3VzFKR3Z0STJNbEFVZ3V2VENsY29HU1Znd18tQS1kMnpYVy1RV0VLdTc5YmkyQQ?oc=5",
+      "source": "VR陀螺",
       "published": "2026-12-07"
     },
     {
       "title": "PICO新掌门，开售万元头显",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9DR0N4TVFhMk12NnAwMno2YUpodHFpTzVKVXptSVVySVVINlpERjdoU2lkYUNJUGkwWnB3cExSZDNSTGNKdC1nY0FtSkNOMGdBdF9ZdmQtZE1pcEpWalNhWg?oc=5",
-      "source": "东方财富网",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdkdJc3JJVFBvVDEzc3pMNnRSUGlKTmh2cGhHUVVuUmV3Nk9za2REMl9EWmxTRUhNdTByaTFyYzhaTER5UlEtZ0VjLXo2eGZaSFcwdlZxNGQ4bm9GMl85a01STDUxU0N5RkJhZG1LcHlKSW41UWxTcFR3cnFLcWZzRWVrQ2hkS21obTI3RHFOMA?oc=5",
+      "source": "21财经",
       "published": "2026-12-07"
-    },
-    {
-      "title": "【歌尔代工、视涯供屏，字节PICO 旗舰头显发布，定价 15999 元】PjTime.COM 新品快讯",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9WNlFzWEtIN2FUX1Q2RHE2MHZfZjI3clBXNE9CR3FUVnRFdGlwelh3aWlrdHE2YUFUa0NPU0pFdVk5MWVnSnFsalZKMDlrMjl2WTcyMmk1MXBDTVRr?oc=5",
-      "source": "投影时代",
-      "published": "2026-12-06"
     }
   ]
 }
