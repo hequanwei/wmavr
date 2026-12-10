@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "note": "每天从公开订阅源更新 5 条。只收一体机、手机盒子和 AR 眼镜，不含显卡。X 的读取接口不开放，所以没有接 X。",
   "items": [
+    {
+      "title": "XR 眼镜 VITURE 携手滴滴与《影之刃零》，将 174 英寸巨幕搬进网约车后座｜最前线-36氪",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9FaC1ELXhXMW9RWHpWTWF2YW9WQmJIT2toQU9pMG1ha1c0aG43dnJxaWM1c0s5M3JmcTMxZm0xVVB3eEFNNllUa2FsNDVKWlk?oc=5",
+      "source": "www.36kr.com",
+      "published": "2026-12-10"
+    },
+    {
+      "title": "Magic Leap Says New Facility Will Manufacture Up to 10M Waveguides Annually for AR Glasses",
+      "url": "https://roadtovr.com/magic-leap-new-hq-ar-waveguide-optics/",
+      "source": "Road to VR",
+      "published": "2026-12-10"
+    },
+    {
+      "title": "Crunchyroll Gets Official App For Quest & VR Glasses",
+      "url": "https://www.uploadvr.com/crunchyroll-gets-official-app-for-quest-vr-glasses/",
+      "source": "UploadVR",
+      "published": "2026-12-10"
+    },
     {
       "title": "49克的眼镜如何玩出新花样？乐奇Rokid江西首店落子南昌背后",
       "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1tdzVmSlR5T09xTHNjcWJFMTRwcV82dXZuZ1ZPb3JjQlJvR3hwbkpLbDFVTmJiMDl0RDNKb3VBMjRBbnF0dUI3RzVB?oc=5",
@@ -9,28 +27,10 @@
       "published": "2026-12-09"
     },
     {
-      "title": "恒玄科技：BES2800系列芯片已导入雷鸟、Rokid等智能眼镜领域客户",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5hYml4aGg4LUllQklPdWZwUDZudkxMZ2JDOEJSNVFnRlo4QnIyeGhIVWVFVjJaT1Z6em93RmI0eEdpWmc2OFFnazA2MA?oc=5",
-      "source": "新浪网",
+      "title": "全球唯二出货破百万的AR眼镜，资本为何疯抢雷鸟？",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE11VjRZdl9XSGI5SXNxV1BINlNJMTFRZ2Mtc0IzLXktcXZLb0pEcUg4eHdsSmdXQy15SWJwLWtGbHUyRTlmeXV2cVdxQjNtNTZNb1RPd0huV3FRdmI2NXAwdkpMMzY5YjEzNjNZQVZiTFc?oc=5",
+      "source": "87870",
       "published": "2026-12-08"
-    },
-    {
-      "title": "雷鸟创新跻身全球科技独角兽，成首个出货破百万台的中国AR眼镜品牌",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB6QmktSXl5Q0ZiUHBVVmNvamppY1p5TmJoZWRNZmtwSFE3dkh0OFlkOVk2R2RoblExVjNNZEtLUDJ3QTFpaGV2S0xOQzlmZ2ZEUG5YcmNPdDF2ZGlsVUE?oc=5",
-      "source": "SmartHey",
-      "published": "2026-12-08"
-    },
-    {
-      "title": "VR游戏周报丨PICO新一代MR头显发布；《Synth Riders》开发商再裁员",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ET2t6TE9ERUZmcTRFOC1FZU92dVc3VzFKR3Z0STJNbEFVZ3V2VENsY29HU1Znd18tQS1kMnpYVy1RV0VLdTc5YmkyQQ?oc=5",
-      "source": "VR陀螺",
-      "published": "2026-12-07"
-    },
-    {
-      "title": "PICO新掌门，开售万元头显",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdkdJc3JJVFBvVDEzc3pMNnRSUGlKTmh2cGhHUVVuUmV3Nk9za2REMl9EWmxTRUhNdTByaTFyYzhaTER5UlEtZ0VjLXo2eGZaSFcwdlZxNGQ4bm9GMl85a01STDUxU0N5RkJhZG1LcHlKSW41UWxTcFR3cnFLcWZzRWVrQ2hkS21obTI3RHFOMA?oc=5",
-      "source": "21财经",
-      "published": "2026-12-07"
     }
   ]
 }
