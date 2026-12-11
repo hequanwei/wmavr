@@ -1,18 +1,24 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "note": "每天从公开订阅源更新 5 条。只收一体机、手机盒子和 AR 眼镜，不含显卡。X 的读取接口不开放，所以没有接 X。",
   "items": [
     {
-      "title": "XR 眼镜 VITURE 携手滴滴与《影之刃零》，将 174 英寸巨幕搬进网约车后座｜最前线-36氪",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9FaC1ELXhXMW9RWHpWTWF2YW9WQmJIT2toQU9pMG1ha1c0aG43dnJxaWM1c0s5M3JmcTMxZm0xVVB3eEFNNllUa2FsNDVKWlk?oc=5",
-      "source": "www.36kr.com",
-      "published": "2026-12-10"
+      "title": "Meta’s Black Friday Discount Returns: Quest 3S & Smart Glasses on Sale for a Limited Time",
+      "url": "https://roadtovr.com/meta-holiday-sale-quest-3s-ray-ban-oakley-2026/",
+      "source": "Road to VR",
+      "published": "2026-12-11"
     },
     {
-      "title": "Magic Leap Says New Facility Will Manufacture Up to 10M Waveguides Annually for AR Glasses",
-      "url": "https://roadtovr.com/magic-leap-new-hq-ar-waveguide-optics/",
-      "source": "Road to VR",
-      "published": "2026-12-10"
+      "title": "雷鸟发布全新光学镜片品牌RayNeo LENS，面向所有AR眼镜开放配镜",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNF9XUDVUYmY0RWVOalB1X3R3dEc5VE1rdUFKSTROTTVnSDJSOHlGLXNyTElTeFQ4YnFEWGF5UWdkbFdwZk8yLWpvVmRkZXNEdDdJa1FWblhIY3hXT2JuLUx4SHdSbjZEZFRTT1I2LUtWVlRNQnFubzhZa0pGTEhSdTUtM1VzQWc4?oc=5",
+      "source": "Sohu",
+      "published": "2026-12-11"
+    },
+    {
+      "title": "三星-谷歌Android XR智能眼镜美韩正式开售：首尔门店午夜排队，外媒首批评测褒贬不一",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA0OWVETERoWHJyZEtPM1BrUTRkYVdkODJxN0ZmX3JGMGFYeWhiZ05yNXBNQzhvVXBwTHlqYjFFajNxMWJJajVxeGtFTQ?oc=5",
+      "source": "VR陀螺",
+      "published": "2026-12-11"
     },
     {
       "title": "Crunchyroll Gets Official App For Quest & VR Glasses",
@@ -21,16 +27,10 @@
       "published": "2026-12-10"
     },
     {
-      "title": "49克的眼镜如何玩出新花样？乐奇Rokid江西首店落子南昌背后",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1tdzVmSlR5T09xTHNjcWJFMTRwcV82dXZuZ1ZPb3JjQlJvR3hwbkpLbDFVTmJiMDl0RDNKb3VBMjRBbnF0dUI3RzVB?oc=5",
-      "source": "凤凰网江西",
+      "title": "网约车后座上的巨幕，VITURE把XR眼镜塞进了上海最日常的动线",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBKMVdxODl6bFZ6QlEycE9WMU1BWUZmUmhCU3FLellpbWRYaE1UR3FPWjJUaEx5Ty1DTFdEcXZqZUp2NjdveGM1X1VISEE?oc=5",
+      "source": "凤凰网",
       "published": "2026-12-09"
-    },
-    {
-      "title": "全球唯二出货破百万的AR眼镜，资本为何疯抢雷鸟？",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE11VjRZdl9XSGI5SXNxV1BINlNJMTFRZ2Mtc0IzLXktcXZLb0pEcUg4eHdsSmdXQy15SWJwLWtGbHUyRTlmeXV2cVdxQjNtNTZNb1RPd0huV3FRdmI2NXAwdkpMMzY5YjEzNjNZQVZiTFc?oc=5",
-      "source": "87870",
-      "published": "2026-12-08"
     }
   ]
 }
