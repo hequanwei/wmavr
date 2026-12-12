@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "note": "每天从公开订阅源更新 5 条。只收一体机、手机盒子和 AR 眼镜，不含显卡。X 的读取接口不开放，所以没有接 X。",
   "items": [
+    {
+      "title": "雷鸟放大招！第四代彩色光学登场，全彩AR眼镜迎来新突破",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOR3BqeWxuYU00TWdvQzF6SmJWUzE3eWJ2U1ZQTjBEdmJucFExeVk3am5remdpb3RqRlhQT2s3WDdCcDlLSzVmNjhuX25nd1NXM0xMSENaRG5SRl9mRE4zRDcwUExuc2FfMlM3a3FudzhxbUJlQ3VGZC1MR2ViZUUyTjFFUmlSNUtQ?oc=5",
+      "source": "Sohu",
+      "published": "2026-12-12"
+    },
+    {
+      "title": "This cozy Quest farming game has a free demo before its January launch",
+      "url": "https://mixed-news.com/en/havenfall-isles-free-quest-farming-demo-january-early-access/",
+      "source": "Mixed",
+      "published": "2026-12-12"
+    },
+    {
+      "title": "Gemini 眼镜还是 Ray-Ban Meta，续航与隐私对比",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQWZ2V3RwWE1iUktZN2t0LWF2S3JUWHNpcEtyOXBmXy1NOFZxRHlvUmFlbGRPRFNZWF80WVdSWXB1VjNOVVRmV09YdEV1OFRkcEYyWmd3SFdUQjRwT2paMXV2NUNkeHVBU2pxSzR6TGJ6VlAyRDJENHU2Tnc3eHlLaGdlVQ?oc=5",
+      "source": "Pasquale Pillitteri",
+      "published": "2026-12-11"
+    },
     {
       "title": "Meta’s Black Friday Discount Returns: Quest 3S & Smart Glasses on Sale for a Limited Time",
       "url": "https://roadtovr.com/meta-holiday-sale-quest-3s-ray-ban-oakley-2026/",
@@ -9,28 +27,10 @@
       "published": "2026-12-11"
     },
     {
-      "title": "雷鸟发布全新光学镜片品牌RayNeo LENS，面向所有AR眼镜开放配镜",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNF9XUDVUYmY0RWVOalB1X3R3dEc5VE1rdUFKSTROTTVnSDJSOHlGLXNyTElTeFQ4YnFEWGF5UWdkbFdwZk8yLWpvVmRkZXNEdDdJa1FWblhIY3hXT2JuLUx4SHdSbjZEZFRTT1I2LUtWVlRNQnFubzhZa0pGTEhSdTUtM1VzQWc4?oc=5",
-      "source": "Sohu",
-      "published": "2026-12-11"
-    },
-    {
-      "title": "三星-谷歌Android XR智能眼镜美韩正式开售：首尔门店午夜排队，外媒首批评测褒贬不一",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA0OWVETERoWHJyZEtPM1BrUTRkYVdkODJxN0ZmX3JGMGFYeWhiZ05yNXBNQzhvVXBwTHlqYjFFajNxMWJJajVxeGtFTQ?oc=5",
-      "source": "VR陀螺",
-      "published": "2026-12-11"
-    },
-    {
       "title": "Crunchyroll Gets Official App For Quest & VR Glasses",
       "url": "https://www.uploadvr.com/crunchyroll-gets-official-app-for-quest-vr-glasses/",
       "source": "UploadVR",
       "published": "2026-12-10"
-    },
-    {
-      "title": "网约车后座上的巨幕，VITURE把XR眼镜塞进了上海最日常的动线",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBKMVdxODl6bFZ6QlEycE9WMU1BWUZmUmhCU3FLellpbWRYaE1UR3FPWjJUaEx5Ty1DTFdEcXZqZUp2NjdveGM1X1VISEE?oc=5",
-      "source": "凤凰网",
-      "published": "2026-12-09"
     }
   ]
 }
