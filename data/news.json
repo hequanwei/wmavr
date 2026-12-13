@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "note": "每天从公开订阅源更新 5 条。只收一体机、手机盒子和 AR 眼镜，不含显卡。X 的读取接口不开放，所以没有接 X。",
   "items": [
+    {
+      "title": "Rokid发布Color AI眼镜 彩色显示配智能戒指",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBWd3I4RXI4T2NUVUxIVHduR29rSG5wZjRqazZUcWZFS3ltOGJCN29lMFlTZFR6VzV3cGUwLVVtdUNJNkxuTDNaZEd6aWM?oc=5",
+      "source": "www.itsdw.cn",
+      "published": "2026-12-13"
+    },
     {
       "title": "雷鸟放大招！第四代彩色光学登场，全彩AR眼镜迎来新突破",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOR3BqeWxuYU00TWdvQzF6SmJWUzE3eWJ2U1ZQTjBEdmJucFExeVk3am5remdpb3RqRlhQT2s3WDdCcDlLSzVmNjhuX25nd1NXM0xMSENaRG5SRl9mRE4zRDcwUExuc2FfMlM3a3FudzhxbUJlQ3VGZC1MR2ViZUUyTjFFUmlSNUtQ?oc=5",
@@ -9,21 +15,15 @@
       "published": "2026-12-12"
     },
     {
-      "title": "This cozy Quest farming game has a free demo before its January launch",
-      "url": "https://mixed-news.com/en/havenfall-isles-free-quest-farming-demo-january-early-access/",
-      "source": "Mixed",
-      "published": "2026-12-12"
-    },
-    {
-      "title": "Gemini 眼镜还是 Ray-Ban Meta，续航与隐私对比",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQWZ2V3RwWE1iUktZN2t0LWF2S3JUWHNpcEtyOXBmXy1NOFZxRHlvUmFlbGRPRFNZWF80WVdSWXB1VjNOVVRmV09YdEV1OFRkcEYyWmd3SFdUQjRwT2paMXV2NUNkeHVBU2pxSzR6TGJ6VlAyRDJENHU2Tnc3eHlLaGdlVQ?oc=5",
-      "source": "Pasquale Pillitteri",
-      "published": "2026-12-11"
-    },
-    {
       "title": "Meta’s Black Friday Discount Returns: Quest 3S & Smart Glasses on Sale for a Limited Time",
       "url": "https://roadtovr.com/meta-holiday-sale-quest-3s-ray-ban-oakley-2026/",
       "source": "Road to VR",
+      "published": "2026-12-11"
+    },
+    {
+      "title": "雷鸟发布全新光学镜片品牌RayNeo LENS，面向所有AR眼镜开放配镜",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNF9XUDVUYmY0RWVOalB1X3R3dEc5VE1rdUFKSTROTTVnSDJSOHlGLXNyTElTeFQ4YnFEWGF5UWdkbFdwZk8yLWpvVmRkZXNEdDdJa1FWblhIY3hXT2JuLUx4SHdSbjZEZFRTT1I2LUtWVlRNQnFubzhZa0pGTEhSdTUtM1VzQWc4?oc=5",
+      "source": "Sohu",
       "published": "2026-12-11"
     },
     {
