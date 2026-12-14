@@ -1,36 +1,36 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "note": "每天从公开订阅源更新 5 条。只收一体机、手机盒子和 AR 眼镜，不含显卡。X 的读取接口不开放，所以没有接 X。",
   "items": [
     {
-      "title": "Rokid发布Color AI眼镜 彩色显示配智能戒指",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBWd3I4RXI4T2NUVUxIVHduR29rSG5wZjRqazZUcWZFS3ltOGJCN29lMFlTZFR6VzV3cGUwLVVtdUNJNkxuTDNaZEd6aWM?oc=5",
-      "source": "www.itsdw.cn",
-      "published": "2026-12-13"
+      "title": "全彩AR眼镜走向轻量化雷鸟iO+以45克机身首发第四代彩色光学系统- AI",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBQYlRsY29LWlhmVGhCVmJVSV9FX1ZRWUJsWE96bW9CTnpQcmxHYnZwZTc4WF9JWVhBTGxvZTloQ2hUZjZPYWREZUdfWDZMNDV4UTFNcE5R?oc=5",
+      "source": "亿邦动力",
+      "published": "2026-12-14"
     },
     {
-      "title": "雷鸟放大招！第四代彩色光学登场，全彩AR眼镜迎来新突破",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOR3BqeWxuYU00TWdvQzF6SmJWUzE3eWJ2U1ZQTjBEdmJucFExeVk3am5remdpb3RqRlhQT2s3WDdCcDlLSzVmNjhuX25nd1NXM0xMSENaRG5SRl9mRE4zRDcwUExuc2FfMlM3a3FudzhxbUJlQ3VGZC1MR2ViZUUyTjFFUmlSNUtQ?oc=5",
+      "title": "NTT DOCOMO在日本开售XREAL AURA有线XR眼镜，日本含税起售价229801日元",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBJQ0VBSmszdERxNTZwUGxLcVc0S2JxQkJuLWJlc1RTb0kxaldIWjU5Y29rMGdXc0dKcnN5NkJybm4tZ3p2SGRzZDUwcw?oc=5",
+      "source": "VR陀螺",
+      "published": "2026-12-14"
+    },
+    {
+      "title": "Rokid Color全彩AI眼镜即将登陆Kickstarter：双眼全彩显示，配智能戒指手势操控",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQc09xSVdROEZqWGI1bk9mVjR3VGUwNWdvTGZXM1dBZFY5ZXZCcmtmSGZQRkt6WUtIb3hxTXI1R1UtZlFLMGQtVnpVZDJCR0VOc0hFYm1wSkpBcVBpam5ZY0VGMGc5VkpOTVNKN0lDbzRfMXdHN2NWaEhiT1RCRzlpbmo3WTloUFdo?oc=5",
       "source": "Sohu",
-      "published": "2026-12-12"
+      "published": "2026-12-14"
+    },
+    {
+      "title": "雷鸟推第四代彩色光学系统 智能眼镜赛道直面结构分化",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBaTDh6bGgyX0pSYTNYeGFtajRWOWlOVzVPSm9SY1lPYlRaSjJBSUlBTVlaMmN2TEk4TzFKc3F0ZDZsbEZZaktrVnpDczJoM19qLWdnVERYU1hVaElyXzBBMUpn?oc=5",
+      "source": "证券之星",
+      "published": "2026-12-13"
     },
     {
       "title": "Meta’s Black Friday Discount Returns: Quest 3S & Smart Glasses on Sale for a Limited Time",
       "url": "https://roadtovr.com/meta-holiday-sale-quest-3s-ray-ban-oakley-2026/",
       "source": "Road to VR",
       "published": "2026-12-11"
-    },
-    {
-      "title": "雷鸟发布全新光学镜片品牌RayNeo LENS，面向所有AR眼镜开放配镜",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNF9XUDVUYmY0RWVOalB1X3R3dEc5VE1rdUFKSTROTTVnSDJSOHlGLXNyTElTeFQ4YnFEWGF5UWdkbFdwZk8yLWpvVmRkZXNEdDdJa1FWblhIY3hXT2JuLUx4SHdSbjZEZFRTT1I2LUtWVlRNQnFubzhZa0pGTEhSdTUtM1VzQWc4?oc=5",
-      "source": "Sohu",
-      "published": "2026-12-11"
-    },
-    {
-      "title": "Crunchyroll Gets Official App For Quest & VR Glasses",
-      "url": "https://www.uploadvr.com/crunchyroll-gets-official-app-for-quest-vr-glasses/",
-      "source": "UploadVR",
-      "published": "2026-12-10"
     }
   ]
 }
