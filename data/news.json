@@ -1,23 +1,23 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-16",
   "note": "每天从公开订阅源更新 5 条。只收一体机、手机盒子和 AR 眼镜，不含显卡。X 的读取接口不开放，所以没有接 X。",
   "items": [
+    {
+      "title": "CheckMag | Rokid Color 智能眼镜前瞻：Meta Ray-Ban Display 的有力对手，但有个短板",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQk8xZTVBaXJ1WWJEZlBpS1AxaGtDT2lsMXI0bDBuYlZJaGtvSEZHMWtrdk5rNUQ1SURUaE5sNTI1SFZQeE9BYU9ESndzcHF0SVNsV2RtVTItQzRyNGNxQ0N3aXVEeUFDeVhrSkF1R0lMNnNXWklyNWNnSGFRVzU5WEpmODQ1UGM?oc=5",
+      "source": "Notebookcheck CN",
+      "published": "2026-12-15"
+    },
+    {
+      "title": "Snap公开AR眼镜隐私保护专利，限制第三方应用获取原始音视频数据",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1IU3hjeDFoMzFjUkR5X0F1eVJvWVpzcFFpb29tZjRiQVE1SmM2dTlUZGRvRk5xTFRqSXRUYXZ1SXhYbkk4QThDYVdkRQ?oc=5",
+      "source": "VR陀螺",
+      "published": "2026-12-15"
+    },
     {
       "title": "全彩AR眼镜走向轻量化雷鸟iO+以45克机身首发第四代彩色光学系统- AI",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBQYlRsY29LWlhmVGhCVmJVSV9FX1ZRWUJsWE96bW9CTnpQcmxHYnZwZTc4WF9JWVhBTGxvZTloQ2hUZjZPYWREZUdfWDZMNDV4UTFNcE5R?oc=5",
       "source": "亿邦动力",
-      "published": "2026-12-14"
-    },
-    {
-      "title": "NTT DOCOMO在日本开售XREAL AURA有线XR眼镜，日本含税起售价229801日元",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBJQ0VBSmszdERxNTZwUGxLcVc0S2JxQkJuLWJlc1RTb0kxaldIWjU5Y29rMGdXc0dKcnN5NkJybm4tZ3p2SGRzZDUwcw?oc=5",
-      "source": "VR陀螺",
-      "published": "2026-12-14"
-    },
-    {
-      "title": "Rokid Color全彩AI眼镜即将登陆Kickstarter：双眼全彩显示，配智能戒指手势操控",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQc09xSVdROEZqWGI1bk9mVjR3VGUwNWdvTGZXM1dBZFY5ZXZCcmtmSGZQRkt6WUtIb3hxTXI1R1UtZlFLMGQtVnpVZDJCR0VOc0hFYm1wSkpBcVBpam5ZY0VGMGc5VkpOTVNKN0lDbzRfMXdHN2NWaEhiT1RCRzlpbmo3WTloUFdo?oc=5",
-      "source": "Sohu",
       "published": "2026-12-14"
     },
     {
