@@ -1,36 +1,36 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "note": "每天从公开订阅源更新 5 条。只收一体机、手机盒子和 AR 眼镜，不含显卡。X 的读取接口不开放，所以没有接 X。",
   "items": [
+    {
+      "title": "VR眼镜能否成功，取决于Meta从Quest Pro的失败中学到了什么",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE00QkpwdXBoclBQcXpxVW1LeXAxSW5xSkdFbTRQaEcwNUozTHhITEx6T2xJdHpzcWx2Vi1jQUJmdVhNUzg?oc=5",
+      "source": "Nweon",
+      "published": "2026-12-17"
+    },
+    {
+      "title": "苹果收缩Vision Pro业务：美国99%门店无法自提，研发与软件项目同步缩减",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5kS0JZZEx4NVFhbWxEQVMtSHZtdWxwN0llVW4xRGo1Sld0QWhkM25fVHR2bXVieDRGLTlnNkVWZ1BjNVdoYWRlLWU3N3E?oc=5",
+      "source": "凤凰网科技",
+      "published": "2026-12-17"
+    },
+    {
+      "title": "The Success of VR Glasses Depends on What Meta Learned from Quest Pro’s Failure",
+      "url": "https://roadtovr.com/the-success-of-vr-glasses-depends-on-what-meta-learned-from-quest-pros-failure/",
+      "source": "Road to VR",
+      "published": "2026-12-17"
+    },
+    {
+      "title": "雷鸟创新计划2027年扩产，AR眼镜惠山基地2028 年产能有望倍增",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBVZUdTS0FjcjJMelpSWFdmUUFSYjBzVlNJSDl3bTlPS0tzWGJfQzlxRlJxc1dFVXpZNWJBRlNVVlhJb3pvcmc?oc=5",
+      "source": "https://www.abvr360.com/",
+      "published": "2026-12-16"
+    },
     {
       "title": "CheckMag | Rokid Color 智能眼镜前瞻：Meta Ray-Ban Display 的有力对手，但有个短板",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQk8xZTVBaXJ1WWJEZlBpS1AxaGtDT2lsMXI0bDBuYlZJaGtvSEZHMWtrdk5rNUQ1SURUaE5sNTI1SFZQeE9BYU9ESndzcHF0SVNsV2RtVTItQzRyNGNxQ0N3aXVEeUFDeVhrSkF1R0lMNnNXWklyNWNnSGFRVzU5WEpmODQ1UGM?oc=5",
       "source": "Notebookcheck CN",
       "published": "2026-12-15"
-    },
-    {
-      "title": "全彩AR眼镜走向轻量化雷鸟iO+以45克机身首发第四代彩色光学系统- AI",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBQYlRsY29LWlhmVGhCVmJVSV9FX1ZRWUJsWE96bW9CTnpQcmxHYnZwZTc4WF9JWVhBTGxvZTloQ2hUZjZPYWREZUdfWDZMNDV4UTFNcE5R?oc=5",
-      "source": "亿邦动力",
-      "published": "2026-12-14"
-    },
-    {
-      "title": "Rokid Color全彩AI眼镜即将登陆Kickstarter：双眼全彩显示，配智能戒指手势操控",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQc09xSVdROEZqWGI1bk9mVjR3VGUwNWdvTGZXM1dBZFY5ZXZCcmtmSGZQRkt6WUtIb3hxTXI1R1UtZlFLMGQtVnpVZDJCR0VOc0hFYm1wSkpBcVBpam5ZY0VGMGc5VkpOTVNKN0lDbzRfMXdHN2NWaEhiT1RCRzlpbmo3WTloUFdo?oc=5",
-      "source": "Sohu",
-      "published": "2026-12-14"
-    },
-    {
-      "title": "雷鸟推第四代彩色光学系统 智能眼镜赛道直面结构分化",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBaTDh6bGgyX0pSYTNYeGFtajRWOWlOVzVPSm9SY1lPYlRaSjJBSUlBTVlaMmN2TEk4TzFKc3F0ZDZsbEZZaktrVnpDczJoM19qLWdnVERYU1hVaElyXzBBMUpn?oc=5",
-      "source": "证券之星",
-      "published": "2026-12-13"
-    },
-    {
-      "title": "Meta’s Black Friday Discount Returns: Quest 3S & Smart Glasses on Sale for a Limited Time",
-      "url": "https://roadtovr.com/meta-holiday-sale-quest-3s-ray-ban-oakley-2026/",
-      "source": "Road to VR",
-      "published": "2026-12-11"
     }
   ]
 }
