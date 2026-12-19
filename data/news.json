@@ -1,36 +1,36 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "note": "每天从公开订阅源更新 5 条。只收一体机、手机盒子和 AR 眼镜，不含显卡。X 的读取接口不开放，所以没有接 X。",
   "items": [
     {
-      "title": "VR Glasses成败取决于Meta是否从Quest Pro的失败中吸取教训",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaHBCRjBWTmF0Ym5oclVMU3FZczRLT24zNFZFbkZjR05QMllLZEk2UEJZMmlPcGgwVnQzamxXTWlRVk5yMnFjNHc5N0FWbk5Nblg2V1VHSEdGeVlrckh5cm9ZZ2hlNERZc1N2RTBNRlowSl9KaW43dnd0MmN6VmhfMFoycG4yak5s?oc=5",
-      "source": "Sohu",
+      "title": "Rokid Glasses 2 AI眼镜香港登场｜支援广东话指令＋夜拍 $5,088",
+      "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxNeU5YVFN3YlFWRlFkcDE4WTlfdno0MW9NSGktdzh1Ni1VUW50TS12OVFXMUw0M19fSHktRll1V2V1M09URmpabGtLX2tjUHJQRjNmOWV0a1NvX2Y2YTRXak1WQms2ZXVla2pES3dkZlAySmdLRG9hQVNXbzA3dy1MTllHaWxtVGdkNzY0ZW50dkRYeHROWlNVNkN0SmljMllwMVpseWdLMHhaRmdEdXJ5UEtPNG1YU05iZ3RnU0x1eXF3Y0pFVmdsNDA3UE5uZ1pBUGZBcDRBdjk1Y2lMNXgzRDI3RDNGejlBZ2VWTmdBaHNnOUVHRFJPQWQ2N3Z6Y0E3TWJfSHY3RGxvRkZwOVFrM2NOaTFRVGpzel82SmprWDVzYUw1MkM5ZG9IdnN6ZVRUc3BJUC1GRjdka1FVQXRPRG02dGxuMkRkQkdVS0RRVlQ?oc=5",
+      "source": "香港01",
+      "published": "2026-12-19"
+    },
+    {
+      "title": "New 3D Movies Land on Quest via Peacock as Meta Prepares for VR Glasses",
+      "url": "https://roadtovr.com/quest-3d-movies-peacock-app-vr-glasses/",
+      "source": "Road to VR",
       "published": "2026-12-18"
     },
     {
-      "title": "Apple Reportedly Scales Back Vision Pro Sales as Store Availability Vanishes",
-      "url": "https://roadtovr.com/apple-vision-pro-scaled-back-store-availablity-discontinued/",
-      "source": "Road to VR",
-      "published": "2026-12-17"
+      "title": "从欧美第一到滴滴后座，VITURE如何用“出行+游戏”带XR眼镜破圈？",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBvVTN4Y0ROZ2hEMmpBU3NFS3VvRWg3UG9BNDFzc2QxanBzYWtZcE9xQ0d4bXZRdWplb3NuUTFnTU8zYWRSTnFaLVJBZzJRcVNv?oc=5",
+      "source": "创业邦",
+      "published": "2026-12-18"
     },
     {
-      "title": "VR眼镜能否成功，取决于Meta从Quest Pro的失败中学到了什么",
-      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE00QkpwdXBoclBQcXpxVW1LeXAxSW5xSkdFbTRQaEcwNUozTHhITEx6T2xJdHpzcWx2Vi1jQUJmdVhNUzg?oc=5",
-      "source": "Nweon",
-      "published": "2026-12-17"
+      "title": "VITURE《赛博朋克：边缘行者2》联名XR眼镜日本开订，含税售价99880日元",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9QWTJjbk5YQUVyazd2SVd0ZVlaWmlxTTVXaFhXYXdmOG1xSEJBWG5uOTJYamU0emQ3QnpCeWYya1lWVGREcTF6Z2RlYw?oc=5",
+      "source": "VR陀螺",
+      "published": "2026-12-18"
     },
     {
       "title": "The Success of VR Glasses Depends on What Meta Learned from Quest Pro’s Failure",
       "url": "https://roadtovr.com/the-success-of-vr-glasses-depends-on-what-meta-learned-from-quest-pros-failure/",
       "source": "Road to VR",
       "published": "2026-12-17"
-    },
-    {
-      "title": "雷鸟创新计划2027年扩产，AR眼镜惠山基地2028 年产能有望倍增",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBVZUdTS0FjcjJMelpSWFdmUUFSYjBzVlNJSDl3bTlPS0tzWGJfQzlxRlJxc1dFVXpZNWJBRlNVVlhJb3pvcmc?oc=5",
-      "source": "https://www.abvr360.com/",
-      "published": "2026-12-16"
     }
   ]
 }
