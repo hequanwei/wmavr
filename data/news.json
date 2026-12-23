@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "note": "每天从公开订阅源更新 5 条。只收一体机、手机盒子和 AR 眼镜，不含显卡。X 的读取接口不开放，所以没有接 X。",
   "items": [
+    {
+      "title": "Apple promised penguins in Antarctica, but CNN’s new Vision Pro film takes viewers to the Arctic",
+      "url": "https://mixed-news.com/en/cnn-vanishing-edge-apple-vision-pro-arctic-film/",
+      "source": "Mixed",
+      "published": "2026-12-22"
+    },
+    {
+      "title": "世境创新猫头鹰夜视AR眼镜正式发布",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE51WkFGNEFWaXgtalJqWV84Yld2clU5YUMwaDVIUGVWZTRhM1FpXzFuTVVMZlRDQ19FXy1RREFLYS1hek1yaHNoNnVyTFNDS3J2SmVBc2hkc1UzWkRvOTFmQkRYcDBjbk9wa19xa2d0YXZ4UTlQRHVuaA?oc=5",
+      "source": "新浪财经",
+      "published": "2026-12-22"
+    },
     {
       "title": "Viture hints at wireless casting for XR glasses, giving phones without USB-C video a way in",
       "url": "https://mixed-news.com/en/viture-xr-glasses-wireless-casting-android-xr/",
@@ -9,21 +21,9 @@
       "published": "2026-12-22"
     },
     {
-      "title": "消息称三星带屏AI眼镜代号Haean或瞄准2027年10月发布，微显示方案仍待定",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9rMnNTUEVkRlFocEE4T2FyYmZ3clJOeS10R093V0dfVHY0OHl6bUZYbGNKbm5lZHpZclQ3OHBnaC1yRWtleXRtbnRDaw?oc=5",
-      "source": "VR陀螺",
-      "published": "2026-12-21"
-    },
-    {
-      "title": "IDC：第三季度全球XR设备出货量同比下降21.8%，XR眼镜市场份额超50%",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1ZTlNUMVZTb1o5SndXT094eGJ5bVJOdTdHRXREN3VJNko5em5PVmFhNU9PWkw0bEwtUWdvZnZ4U0FGSGFPcThXY3o0dw?oc=5",
-      "source": "VR陀螺",
-      "published": "2026-12-21"
-    },
-    {
-      "title": "Meta pledged free Ray-Ban smart glasses to blind US veterans, but new requests now go on a waitlist",
-      "url": "https://mixed-news.com/en/free-ray-ban-meta-smart-glasses-blind-veterans-bva-waitlist/",
-      "source": "Mixed",
+      "title": "VR眼镜能否成功，取决于Meta从Quest Pro的失败中学到了什么",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPS3NDb3VJQmdsQkhZNHBDM29PTGk1Q2hFaVM0SjV2b1pGWkhmeGVLTG1YaFhUUUdxSElYcWtOMW5fMllWaUZaMGNSNWQ2d0FFN1VYcFVueXhiUXluc01QQmlfMGo0QUQ1a1pSYzRUU2prR3BWcTdreDdfVGt6N2NXaHRNU2xmV2Vu?oc=5",
+      "source": "搜狐网",
       "published": "2026-12-19"
     },
     {
