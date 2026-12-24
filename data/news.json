@@ -1,36 +1,36 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "note": "每天从公开订阅源更新 5 条。只收一体机、手机盒子和 AR 眼镜，不含显卡。X 的读取接口不开放，所以没有接 X。",
   "items": [
     {
-      "title": "Apple promised penguins in Antarctica, but CNN’s new Vision Pro film takes viewers to the Arctic",
-      "url": "https://mixed-news.com/en/cnn-vanishing-edge-apple-vision-pro-arctic-film/",
+      "title": "雷鸟CEO李宏伟发文斥“预热诉讼”，AR眼镜头部博弈尽显",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQmFGQktCNjVaSTItY0hpcjdJSmNHTW5RQ1JFdDFlaFN6ZHFzb2g4UzFNT0RWX2I0WVdlZ3J2RG1jdmNyaEk4bWdpWTFHNU1lQmRjeGdVNlZiX2dNTmhlOTc3ZmVXS2FZb2NxRktiYkk1ODRhbWJ2dE56bG1sYW45cWwxam5GQWc5Y3RKag?oc=5",
+      "source": "21财经",
+      "published": "2026-12-23"
+    },
+    {
+      "title": "Iron Rebellion slips into 2027 on PS VR2, but the extra time could bring headset features forward to launch",
+      "url": "https://mixed-news.com/en/iron-rebellion-ps-vr2-delay-2027-faction-wars-solo/",
       "source": "Mixed",
-      "published": "2026-12-22"
+      "published": "2026-12-23"
     },
     {
-      "title": "世境创新猫头鹰夜视AR眼镜正式发布",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE51WkFGNEFWaXgtalJqWV84Yld2clU5YUMwaDVIUGVWZTRhM1FpXzFuTVVMZlRDQ19FXy1RREFLYS1hek1yaHNoNnVyTFNDS3J2SmVBc2hkc1UzWkRvOTFmQkRYcDBjbk9wa19xa2d0YXZ4UTlQRHVuaA?oc=5",
-      "source": "新浪财经",
-      "published": "2026-12-22"
-    },
-    {
-      "title": "Viture hints at wireless casting for XR glasses, giving phones without USB-C video a way in",
-      "url": "https://mixed-news.com/en/viture-xr-glasses-wireless-casting-android-xr/",
+      "title": "Rokid’s new colour glasses put a camera viewfinder in the lens so you can see what you’re about to photograph",
+      "url": "https://mixed-news.com/en/rokid-color-smart-glasses-viewfinder-ring-ces/",
       "source": "Mixed",
-      "published": "2026-12-22"
+      "published": "2026-12-23"
     },
     {
-      "title": "VR眼镜能否成功，取决于Meta从Quest Pro的失败中学到了什么",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPS3NDb3VJQmdsQkhZNHBDM29PTGk1Q2hFaVM0SjV2b1pGWkhmeGVLTG1YaFhUUUdxSElYcWtOMW5fMllWaUZaMGNSNWQ2d0FFN1VYcFVueXhiUXluc01QQmlfMGo0QUQ1a1pSYzRUU2prR3BWcTdreDdfVGt6N2NXaHRNU2xmV2Vu?oc=5",
-      "source": "搜狐网",
-      "published": "2026-12-19"
+      "title": "【CES 2027】VITURE官宣亮相CES 2027，新款XR眼镜或支持无线投屏与更高分辨率",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1hMW1VUEFvMTZIM2llRUZPSlgwWkQzU05SVTZQd2JaODdPYTc0bC1ZeXhwMWFRelVTdXZXUDJwN1RUcndyd2pwZFMzaw?oc=5",
+      "source": "VR陀螺",
+      "published": "2026-12-23"
     },
     {
-      "title": "New 3D Movies Land on Quest via Peacock as Meta Prepares for VR Glasses",
-      "url": "https://roadtovr.com/quest-3d-movies-peacock-app-vr-glasses/",
-      "source": "Road to VR",
-      "published": "2026-12-18"
+      "title": "下一代AI眼镜，“科技大厂”和“创业公司”各有打法",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE95SzZyWXZISC10cUppclljbWxhSGl2aXAweEdxVDZ1YXYtRGtUd2FtekYzYVoxNnVKM29CRzFvYzBOeU9VTDFibzlSZw?oc=5",
+      "source": "VR陀螺",
+      "published": "2026-12-23"
     }
   ]
 }
