@@ -1,17 +1,23 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "note": "每天从公开订阅源更新 5 条。只收一体机、手机盒子和 AR 眼镜，不含显卡。X 的读取接口不开放，所以没有接 X。",
   "items": [
+    {
+      "title": "Meta Ray-Ban Display或许是计算的未来，但VR Glasses才是乐趣的未来",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeXlWZU5lTEdRZG1CaEhVaU1NZFg3QWVrQjFpUzBLcEp6WjdPOEhuRy04NXF3U21MQkNvb0dyQ3JmZkY1d0JfVzgtTDN0YVRWMFFMY3d5ZFNYMDlXNmU5ZUxrMFhnSzR6QjlWMzNiNkJXZWJxRE5fXzVET19VRXNCN1VmakNTVUxS?oc=5",
+      "source": "搜狐网",
+      "published": "2026-12-25"
+    },
+    {
+      "title": "自称全球营收第一的AR眼镜XREAL，在美国亚马逊却输给了VITURE？",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0zRXpWZWZOejRqdEZ0SGNzVkhxbjUxSnRmN2FPQ1ZYZFowdUtzU3d4QklqVkhIQnRIMkpTcVpDc0FGOXUyQ2plSWhGbmNleFBq?oc=5",
+      "source": "凤凰网",
+      "published": "2026-12-24"
+    },
     {
       "title": "雷鸟CEO李宏伟发文斥“预热诉讼”，AR眼镜头部博弈尽显",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQmFGQktCNjVaSTItY0hpcjdJSmNHTW5RQ1JFdDFlaFN6ZHFzb2g4UzFNT0RWX2I0WVdlZ3J2RG1jdmNyaEk4bWdpWTFHNU1lQmRjeGdVNlZiX2dNTmhlOTc3ZmVXS2FZb2NxRktiYkk1ODRhbWJ2dE56bG1sYW45cWwxam5GQWc5Y3RKag?oc=5",
       "source": "21财经",
-      "published": "2026-12-23"
-    },
-    {
-      "title": "Iron Rebellion slips into 2027 on PS VR2, but the extra time could bring headset features forward to launch",
-      "url": "https://mixed-news.com/en/iron-rebellion-ps-vr2-delay-2027-faction-wars-solo/",
-      "source": "Mixed",
       "published": "2026-12-23"
     },
     {
@@ -23,12 +29,6 @@
     {
       "title": "【CES 2027】VITURE官宣亮相CES 2027，新款XR眼镜或支持无线投屏与更高分辨率",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1hMW1VUEFvMTZIM2llRUZPSlgwWkQzU05SVTZQd2JaODdPYTc0bC1ZeXhwMWFRelVTdXZXUDJwN1RUcndyd2pwZFMzaw?oc=5",
-      "source": "VR陀螺",
-      "published": "2026-12-23"
-    },
-    {
-      "title": "下一代AI眼镜，“科技大厂”和“创业公司”各有打法",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE95SzZyWXZISC10cUppclljbWxhSGl2aXAweEdxVDZ1YXYtRGtUd2FtekYzYVoxNnVKM29CRzFvYzBOeU9VTDFibzlSZw?oc=5",
       "source": "VR陀螺",
       "published": "2026-12-23"
     }
