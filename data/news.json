@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "note": "每天从公开订阅源更新 5 条。只收一体机、手机盒子和 AR 眼镜，不含显卡。X 的读取接口不开放，所以没有接 X。",
   "items": [
+    {
+      "title": "“If you only saw a grey screen in your headset, that was our bug.” UnsTruck fixes VR after a rocky launch",
+      "url": "https://mixed-news.com/en/unstruck-vr-grey-screen-fix-quest-3s-steamvr-patch/",
+      "source": "Mixed",
+      "published": "2026-12-26"
+    },
+    {
+      "title": "雷鸟完成股改，AR眼镜“第一股”竞速升温-证券之星",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1Oak91YVJyZ2lwZGc0WW9peEtobGUxcmhkRFN2SUQzM2t2RFo5blUxMjFqWHBINC1lSjN0Q1hPU3EyUURzZnZqREdoVmlUaDVpLWNvZGhzN3JDOTNDM2c?oc=5",
+      "source": "证券之星",
+      "published": "2026-12-25"
+    },
     {
       "title": "Meta Ray-Ban Display或许是计算的未来，但VR Glasses才是乐趣的未来",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeXlWZU5lTEdRZG1CaEhVaU1NZFg3QWVrQjFpUzBLcEp6WjdPOEhuRy04NXF3U21MQkNvb0dyQ3JmZkY1d0JfVzgtTDN0YVRWMFFMY3d5ZFNYMDlXNmU5ZUxrMFhnSzR6QjlWMzNiNkJXZWJxRE5fXzVET19VRXNCN1VmakNTVUxS?oc=5",
@@ -18,18 +30,6 @@
       "title": "雷鸟CEO李宏伟发文斥“预热诉讼”，AR眼镜头部博弈尽显",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQmFGQktCNjVaSTItY0hpcjdJSmNHTW5RQ1JFdDFlaFN6ZHFzb2g4UzFNT0RWX2I0WVdlZ3J2RG1jdmNyaEk4bWdpWTFHNU1lQmRjeGdVNlZiX2dNTmhlOTc3ZmVXS2FZb2NxRktiYkk1ODRhbWJ2dE56bG1sYW45cWwxam5GQWc5Y3RKag?oc=5",
       "source": "21财经",
-      "published": "2026-12-23"
-    },
-    {
-      "title": "Rokid’s new colour glasses put a camera viewfinder in the lens so you can see what you’re about to photograph",
-      "url": "https://mixed-news.com/en/rokid-color-smart-glasses-viewfinder-ring-ces/",
-      "source": "Mixed",
-      "published": "2026-12-23"
-    },
-    {
-      "title": "【CES 2027】VITURE官宣亮相CES 2027，新款XR眼镜或支持无线投屏与更高分辨率",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1hMW1VUEFvMTZIM2llRUZPSlgwWkQzU05SVTZQd2JaODdPYTc0bC1ZeXhwMWFRelVTdXZXUDJwN1RUcndyd2pwZFMzaw?oc=5",
-      "source": "VR陀螺",
       "published": "2026-12-23"
     }
   ]
