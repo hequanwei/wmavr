@@ -1,11 +1,23 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "note": "每天从公开订阅源更新 5 条。只收一体机、手机盒子和 AR 眼镜，不含显卡。X 的读取接口不开放，所以没有接 X。",
   "items": [
     {
-      "title": "CES 2027 倒计时，VITURE 双旗舰 XR 眼镜即将重磅登场",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMGR1LUJhVFVQQ2NnZmZqWXNYaHZpNmIyXzItQWlTLUlleW1pUHBsQ01mcUNZdi1JWkpvODN0OWtnMlNheXIyOUp5YVJOR3NRU01HY1RaZ3g0bEk2eDRDV2lPMXFBV1RUWWxlamZVblVLU2FiRm04TVRYVk1qNGVMd1JfVGlEalVS?oc=5",
-      "source": "搜狐网",
+      "title": "映维日报：PICO Space Pro头显全渠道现货开售",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBiSXhxQ3lOT1N4WWhwSE1vaTh2QzNTYzQ3VWZVTzZYUVdhLUpNYy1KM3c4REktRkRJSHBTVzJxaXo1N1k?oc=5",
+      "source": "Nweon",
+      "published": "2026-12-30"
+    },
+    {
+      "title": "PICO Space Pro头显全渠道现货开售，16GB+256GB版本售价15999元",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9HMkJ5MndUY2FTTVBhUkJSMVVHOHB5Ymk2Qm0yVGpVY09zMjBrOWxoalR6aWV2WTFMQV9mMTMzV1AycnM?oc=5",
+      "source": "Nweon",
+      "published": "2026-12-30"
+    },
+    {
+      "title": "CES 2027 倒计时 VITURE 双旗舰 XR 眼镜即将重磅登场",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9WSm9pUGVWMDNVSmtZSXR1d1FkTklzZXl0Rk9WTC01X09TcEFWMExVWm9Kcm1UbmJGU1RQdjJpUWU0UWx1OGhieWlDRUpyMnVtZFJ4NnE0NFY?oc=5",
+      "source": "驱动之家",
       "published": "2026-12-29"
     },
     {
@@ -19,18 +31,6 @@
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9yMU85YnBhYXpFdUFCOWl0OHREYzVFQ3Z3NGMzYlM1Q0ZjTWIwUUJIQ2VjWEFpTGRvOW0yZ3NNSGZIUHIwbGxpVDZzUUk?oc=5",
       "source": "凤凰网科技",
       "published": "2026-12-28"
-    },
-    {
-      "title": "Meta’s smart glasses can now translate 31 languages, but only six work offline and one model always needs a connection",
-      "url": "https://mixed-news.com/en/meta-smart-glasses-live-translation-offline-languages/",
-      "source": "Mixed",
-      "published": "2026-12-27"
-    },
-    {
-      "title": "最新！雷鸟创新完成股改，AR眼镜「第一股」争夺战升温",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4xS0hvU0lCRGhDbzRlMHIxMEFBc1VyOHFHajBmYmlWUUwzaDdQVV9tUlZLZkYtbjBMNGhQNFByaldQdE91T3lpbzA1MA?oc=5",
-      "source": "VR陀螺",
-      "published": "2026-12-25"
     }
   ]
 }
