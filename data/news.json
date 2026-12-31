@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "note": "每天从公开订阅源更新 5 条。只收一体机、手机盒子和 AR 眼镜，不含显卡。X 的读取接口不开放，所以没有接 X。",
   "items": [
+    {
+      "title": "张杰「开往 1982」沉浸影片 Show 北京站元旦开启，Apple Vision Pro 带来音乐观影新体验",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5PM2NGTFc2MzFTTkRoN3NfRFczbm1RUHVJYkJEUkJfQXI0dzVIdms3YTRNSXFwTzlad3g1VV96b0llV05ldUd0MmkwYUY?oc=5",
+      "source": "爱范儿",
+      "published": "2026-12-31"
+    },
     {
       "title": "映维日报：PICO Space Pro头显全渠道现货开售",
       "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBiSXhxQ3lOT1N4WWhwSE1vaTh2QzNTYzQ3VWZVTzZYUVdhLUpNYy1KM3c4REktRkRJSHBTVzJxaXo1N1k?oc=5",
@@ -24,12 +30,6 @@
       "title": "15999元，字节跳动PICO Space Pro头显16+256GB版本全渠道现货开售",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMWxLQnpLOW5IaEUyY0pRZGIycjQwZE9NZGRSN1RFc3BIemNrV3k3b09RdW51WmdmTk44SnZralNiMmQ3YmFtVGtKQ0VJamV6a3JfajY2X2FudG1ib0tfYmctYUFxUC1XTlJnRVBKbHZnNXdaSTRBSnBIcVJEeFZYQ3VlUy1hSW5M?oc=5",
       "source": "搜狐网",
-      "published": "2026-12-28"
-    },
-    {
-      "title": "雷鸟创新完成股改，但AI眼镜还没摆脱“吃灰”魔咒",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9yMU85YnBhYXpFdUFCOWl0OHREYzVFQ3Z3NGMzYlM1Q0ZjTWIwUUJIQ2VjWEFpTGRvOW0yZ3NNSGZIUHIwbGxpVDZzUUk?oc=5",
-      "source": "凤凰网科技",
       "published": "2026-12-28"
     }
   ]
