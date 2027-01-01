@@ -3,11 +3,17 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>头显对照 · WMAVR</title>
-  <meta name="description" content="对照 Quest 3、Quest 3S、PICO 4 和 PICO 4 Ultra 的串流解码与码率上限。">
+  <title>头显串流对照：四台有公开码率上限的头显</title>
+  <meta name="description" content="Meta Quest 3、Quest 3S、PICO 4、PICO 4 Ultra 的串流解码和码率上限。点型号看详情，或两两对比。">
+  <meta property="og:title" content="头显串流对照：四台有公开码率上限的头显">
+  <meta property="og:description" content="Meta Quest 3、Quest 3S、PICO 4、PICO 4 Ultra 的串流解码和码率上限。点型号看详情，或两两对比。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://wmavr.com/headsets/">
   <link rel="canonical" href="https://wmavr.com/headsets/">
-  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="../css/app.css">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/app.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"头显串流对照：四台有公开码率上限的头显","description":"Meta Quest 3、Quest 3S、PICO 4、PICO 4 Ultra 的串流解码和码率上限。点型号看详情，或两两对比。","url":"https://wmavr.com/headsets/","inLanguage":"zh-CN","isPartOf":{"@type":"WebSite","name":"WMAVR","url":"https://wmavr.com/"},"dateModified":"2026-11-09"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://wmavr.com/"},{"@type":"ListItem","position":2,"name":"头显","item":"https://wmavr.com/headsets/"}]}</script>
 </head>
 <body>
   <div class="wrap">
@@ -21,13 +27,24 @@
           <a href="/directory/">资源目录</a>
         </nav>
       </div>
-      <h1>头显对照</h1>
-      <p class="lede">勾选要比较的型号，看解码和码率上限。没有公开数字的地方会标明。更多头显在 <a href="/hardware/">硬件</a>，那些只写接法。</p>
+      <nav class="crumbs" aria-label="面包屑"><a href="/">首页</a><span aria-hidden="true">/</span><span aria-current="page">头显</span></nav>
+      <h1>头显串流对照</h1>
+      <p class="lede">四台能进诊断的头显。点型号看解码、码率上限和配各显卡的结果；下面可以两两对比。</p>
     </header>
-    <div id="picker" class="steps"></div>
-    <div id="board" class="compare"></div>
+    <main>
+<section class="section">
+<h2>四台头显</h2>
+<p class="fine">点型号看解码、码率上限和配各显卡的结果。</p>
+<div class="cards"><a class="card" href="/headset/quest3/"><strong>Meta Quest 3</strong><span>AV1、HEVC、H.264 都能解，H.264+ 上限 500 Mbps。</span></a><a class="card" href="/headset/quest3s/"><strong>Meta Quest 3S</strong><span>AV1、HEVC 上限 200 Mbps。H.264 上限没有单独数字。</span></a><a class="card" href="/headset/pico4/"><strong>PICO 4</strong><span>不支持 AV1，码率上限也没有公开数字。</span></a><a class="card" href="/headset/pico4ultra/"><strong>PICO 4 Ultra</strong><span>支持 AV1。HEVC、AV1 上限 200 Mbps，H.264 上限未知。</span></a></div>
+</section><section class="section">
+<h2>两两对比</h2>
+<ul class="linklist"><li><a href="/compare/quest3-vs-quest3s/">Meta Quest 3 对比 Meta Quest 3S</a></li><li><a href="/compare/quest3-vs-pico4/">Meta Quest 3 对比 PICO 4</a></li><li><a href="/compare/quest3-vs-pico4ultra/">Meta Quest 3 对比 PICO 4 Ultra</a></li><li><a href="/compare/quest3s-vs-pico4/">Meta Quest 3S 对比 PICO 4</a></li><li><a href="/compare/quest3s-vs-pico4ultra/">Meta Quest 3S 对比 PICO 4 Ultra</a></li><li><a href="/compare/pico4-vs-pico4ultra/">PICO 4 对比 PICO 4 Ultra</a></li></ul>
+</section><p class="fine"><a href="/hardware/">更多头显和设备</a> · <a href="/combo/">显卡与头显组合</a> · <a href="/table/">能力表与出处</a></p>
+    </main>
+    <footer class="site-footer">
+      <p class="fine">按 90Hz 和头显默认分辨率估算。码率上限来自 Virtual Desktop 的公开说明，网络数字是经验值，不是实测。不预测某一款游戏的帧率。</p>
+      <p class="fine">数据更新于 2026-11-09 · <a href="/table/">能力表与出处</a> · <a href="/rig/">串流诊断</a> · <a href="/combo/">全部组合</a></p>
+    </footer>
   </div>
-  <script src="../js/catalog.js"></script>
-  <script src="../js/headsets.js"></script>
 </body>
 </html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wi-Fi 6E 串流：码率上限和能达到的编码</title>
+  <meta name="description" content="Wi-Fi 6E 串流参考码率：500 Mbps（电脑用网线），200 Mbps（电脑也走 Wi-Fi）。看各头显能跑到多少。">
+  <meta property="og:title" content="Wi-Fi 6E 串流：码率上限和能达到的编码">
+  <meta property="og:description" content="Wi-Fi 6E 串流参考码率：500 Mbps（电脑用网线），200 Mbps（电脑也走 Wi-Fi）。看各头显能跑到多少。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://wmavr.com/network/wifi6e/">
+  <link rel="canonical" href="https://wmavr.com/network/wifi6e/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/app.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Wi-Fi 6E 串流：码率上限和能达到的编码","description":"Wi-Fi 6E 串流参考码率：500 Mbps（电脑用网线），200 Mbps（电脑也走 Wi-Fi）。看各头显能跑到多少。","url":"https://wmavr.com/network/wifi6e/","inLanguage":"zh-CN","isPartOf":{"@type":"WebSite","name":"WMAVR","url":"https://wmavr.com/"},"dateModified":"2026-11-09"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://wmavr.com/"},{"@type":"ListItem","position":2,"name":"网络","item":"https://wmavr.com/wifi/"},{"@type":"ListItem","position":3,"name":"Wi-Fi 6E","item":"https://wmavr.com/network/wifi6e/"}]}</script>
+</head>
+<body>
+  <div class="wrap">
+    <header class="site-header">
+      <div class="brand">
+        <a class="logo-link" href="/" aria-label="wmavr"><img src="/img/wordmark.svg" alt=""></a>
+        <nav class="nav" aria-label="栏目">
+          <a href="/">首页</a>
+          <a href="/rig/">串流诊断</a>
+          <a href="/hardware/">硬件</a>
+          <a href="/directory/">资源目录</a>
+        </nav>
+      </div>
+      <nav class="crumbs" aria-label="面包屑"><a href="/">首页</a><span aria-hidden="true">/</span><a href="/wifi/">网络</a><span aria-hidden="true">/</span><span aria-current="page">Wi-Fi 6E</span></nav>
+      <h1>Wi-Fi 6E 串流：码率上限和能达到的编码</h1>
+      <p class="lede">电脑用网线时，可以放到头显自己的 H.264+ 上限。 数字是经验值，不是实测。</p>
+    </header>
+    <main>
+<section class="section">
+<h2>参考码率</h2>
+<p class="fine">数字是按 Virtual Desktop 的接法估的，没有实验室测量。</p>
+<div class="table-wrap"><table class="sheet"><thead><tr><th scope="col">接法</th><th scope="col">参考码率</th></tr></thead><tbody><tr><th scope="row">电脑用网线接到路由器</th><td>500 Mbps</td></tr><tr><th scope="row">电脑也走 Wi-Fi</th><td>200 Mbps</td></tr></tbody></table></div>
+</section><section class="section">
+<h2>各头显在这档网络下能到的上限</h2>
+<p class="fine">格子里是头显的编码上限和这档网络上限取较小的那个。没有公开数字的地方不写数字。</p><h3>电脑用网线（500 Mbps）</h3><div class="table-wrap"><table class="sheet"><thead><tr><th scope="col">头显</th><th scope="col">AV1</th><th scope="col">HEVC</th><th scope="col">H.264</th></tr></thead><tbody><tr><th scope="row"><a href="/headset/quest3/">Meta Quest 3</a></th><td>200 Mbps</td><td>200 Mbps</td><td>500 Mbps</td></tr><tr><th scope="row"><a href="/headset/quest3s/">Meta Quest 3S</a></th><td>200 Mbps</td><td>200 Mbps</td><td>没有公开数字</td></tr><tr><th scope="row"><a href="/headset/pico4/">PICO 4</a></th><td>不支持</td><td>没有公开数字</td><td>没有公开数字</td></tr><tr><th scope="row"><a href="/headset/pico4ultra/">PICO 4 Ultra</a></th><td>200 Mbps</td><td>200 Mbps</td><td>没有公开数字</td></tr></tbody></table></div><h3>电脑也走 Wi-Fi（200 Mbps）</h3><div class="table-wrap"><table class="sheet"><thead><tr><th scope="col">头显</th><th scope="col">AV1</th><th scope="col">HEVC</th><th scope="col">H.264</th></tr></thead><tbody><tr><th scope="row"><a href="/headset/quest3/">Meta Quest 3</a></th><td>200 Mbps</td><td>200 Mbps</td><td>200 Mbps（网络限制）</td></tr><tr><th scope="row"><a href="/headset/quest3s/">Meta Quest 3S</a></th><td>200 Mbps</td><td>200 Mbps</td><td>没有公开数字</td></tr><tr><th scope="row"><a href="/headset/pico4/">PICO 4</a></th><td>不支持</td><td>没有公开数字</td><td>没有公开数字</td></tr><tr><th scope="row"><a href="/headset/pico4ultra/">PICO 4 Ultra</a></th><td>200 Mbps</td><td>200 Mbps</td><td>没有公开数字</td></tr></tbody></table></div>
+</section><section class="section">
+<h2>会不会被这档网络卡住</h2>
+<p class="fine">H.264+ 要 350 Mbps 以上才有意义；AV1 和 HEVC 低于 100 Mbps 时按卡在网络算。</p>
+<ul class="plain"><li><strong>电脑用网线（500 Mbps）</strong>：H.264 高码率够得到 350 Mbps 起步线；AV1 和 HEVC 高于 100 Mbps 的下限。</li><li><strong>电脑也走 Wi-Fi（200 Mbps）</strong>：H.264 高码率到不了 350 Mbps 起步线；AV1 和 HEVC 高于 100 Mbps 的下限。</li></ul>
+</section><p class="fine"><a href="/wifi/">三档网络对照</a> · <a href="/codec/">编码格式</a> · <a href="/combo/">显卡与头显组合</a> · <a href="/rig/">去串流诊断</a></p><section class="sources"><h2>说明</h2><p class="fine">这些码率没有实验室测量，是按 Virtual Desktop 的接法估的。电脑用网线接回路由器，头显走 5 GHz 或 6 GHz。H.264+ 到 400–500 Mbps，需要比较干净的 6 GHz。电脑如果也走 Wi-Fi，可用码率会低一截。 更新于 2026-11-09。</p></section>
+    </main>
+    <footer class="site-footer">
+      <p class="fine">按 90Hz 和头显默认分辨率估算。码率上限来自 Virtual Desktop 的公开说明，网络数字是经验值，不是实测。不预测某一款游戏的帧率。</p>
+      <p class="fine">数据更新于 2026-11-09 · <a href="/table/">能力表与出处</a> · <a href="/rig/">串流诊断</a> · <a href="/combo/">全部组合</a></p>
+    </footer>
+  </div>
+</body>
+</html>

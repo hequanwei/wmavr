@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PICO 4 串流：解码和码率上限</title>
+  <meta name="description" content="PICO 4 支持 HEVC、H.264 解码；码率上限没有公开数字。配不同显卡和 Wi-Fi 时的建议编码。">
+  <meta property="og:title" content="PICO 4 串流：解码和码率上限">
+  <meta property="og:description" content="PICO 4 支持 HEVC、H.264 解码；码率上限没有公开数字。配不同显卡和 Wi-Fi 时的建议编码。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://wmavr.com/headset/pico4/">
+  <link rel="canonical" href="https://wmavr.com/headset/pico4/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/app.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"PICO 4 串流：解码和码率上限","description":"PICO 4 支持 HEVC、H.264 解码；码率上限没有公开数字。配不同显卡和 Wi-Fi 时的建议编码。","url":"https://wmavr.com/headset/pico4/","inLanguage":"zh-CN","isPartOf":{"@type":"WebSite","name":"WMAVR","url":"https://wmavr.com/"},"dateModified":"2026-11-09"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://wmavr.com/"},{"@type":"ListItem","position":2,"name":"头显","item":"https://wmavr.com/headsets/"},{"@type":"ListItem","position":3,"name":"PICO 4","item":"https://wmavr.com/headset/pico4/"}]}</script>
+</head>
+<body>
+  <div class="wrap">
+    <header class="site-header">
+      <div class="brand">
+        <a class="logo-link" href="/" aria-label="wmavr"><img src="/img/wordmark.svg" alt=""></a>
+        <nav class="nav" aria-label="栏目">
+          <a href="/">首页</a>
+          <a href="/rig/">串流诊断</a>
+          <a href="/hardware/">硬件</a>
+          <a href="/directory/">资源目录</a>
+        </nav>
+      </div>
+      <nav class="crumbs" aria-label="面包屑"><a href="/">首页</a><span aria-hidden="true">/</span><a href="/headsets/">头显</a><span aria-hidden="true">/</span><span aria-current="page">PICO 4</span></nav>
+      <h1>PICO 4 串流：解码和码率上限</h1>
+      <p class="lede">不支持 AV1，码率上限也没有公开数字。</p>
+    </header>
+    <main>
+<section class="section">
+<h2>解码和码率上限</h2>
+<p class="fine">码率上限来自 Virtual Desktop 的公开说明。没有公开数字就写没有公开数字。</p>
+<div class="table-wrap"><table class="sheet"><thead><tr><th scope="col">编码</th><th scope="col">能不能解</th><th scope="col">码率上限</th></tr></thead><tbody><tr><th scope="row">AV1</th><td class="no">不支持</td><td>不支持</td></tr><tr><th scope="row">HEVC</th><td class="yes">支持</td><td>没有公开数字</td></tr><tr><th scope="row">H.264</th><td class="yes">支持</td><td>没有公开数字</td></tr></tbody></table></div><p class="fine">PICO 4 Ultra 的产品页写了 AV1。PICO 4 没有这条说明，Virtual Desktop 的 AV1 更新说明也没列入它，所以这里不按支持 AV1 算，也不写码率上限。</p>
+</section><section class="section">
+<h2>同一台头显，换显卡的结果</h2>
+<p class="fine">按 Wi-Fi 6E、电脑用网线估算。拿能编 AV1 的 RTX 4070 和不能编 AV1 的 RTX 3070 作对照。</p>
+<div class="table-wrap"><table class="sheet"><thead><tr><th scope="col">场景</th><th scope="col">RTX 4070（能编 AV1）</th><th scope="col">RTX 3070（不能编 AV1）</th></tr></thead><tbody><tr><th scope="row">节奏 / 竞速</th><td><span class="cell"><strong>H.264</strong> 没有公开数字</span></td><td><span class="cell"><strong>H.264</strong> 没有公开数字</span></td></tr><tr><th scope="row">暗场景</th><td><span class="cell"><strong>HEVC</strong> 没有公开数字<small class="flag">卡在头显</small></span></td><td><span class="cell"><strong>HEVC</strong> 没有公开数字<small class="flag">卡在头显</small></span></td></tr><tr><th scope="row">模拟器</th><td><span class="cell"><strong>H.264</strong> 没有公开数字</span></td><td><span class="cell"><strong>H.264</strong> 没有公开数字</span></td></tr></tbody></table></div>
+</section><section class="section">
+<h2>配 48 张显卡，暗场景卡在哪</h2>
+<p class="fine">按 Wi-Fi 6E、电脑用网线、暗场景估算。点型号看该组合的完整结论。</p>
+<div class="table-wrap"><table class="sheet"><thead><tr><th scope="col">结果</th><th scope="col">显卡</th></tr></thead><tbody><tr><th scope="row">卡在头显</th><td><a href="/combo/rtx-5090-pico4/">RTX 5090</a>、<a href="/combo/rtx-5080-pico4/">RTX 5080</a>、<a href="/combo/rtx-5070ti-pico4/">RTX 5070 Ti</a>、<a href="/combo/rtx-5070-pico4/">RTX 5070</a>、<a href="/combo/rtx-5060ti-pico4/">RTX 5060 Ti</a>、<a href="/combo/rtx-4090-pico4/">RTX 4090</a>、<a href="/combo/rtx-4080s-pico4/">RTX 4080 Super</a>、<a href="/combo/rtx-4080-pico4/">RTX 4080</a>、<a href="/combo/rtx-4070tis-pico4/">RTX 4070 Ti Super</a>、<a href="/combo/rtx-4070ti-pico4/">RTX 4070 Ti</a>、<a href="/combo/rtx-4070s-pico4/">RTX 4070 Super</a>、<a href="/combo/rtx-4070-pico4/">RTX 4070</a>、<a href="/combo/rtx-4060ti-pico4/">RTX 4060 Ti</a>、<a href="/combo/rtx-4060-pico4/">RTX 4060</a>、<a href="/combo/rtx-3090ti-pico4/">RTX 3090 Ti</a>、<a href="/combo/rtx-3090-pico4/">RTX 3090</a>、<a href="/combo/rtx-3080ti-pico4/">RTX 3080 Ti</a>、<a href="/combo/rtx-3080-pico4/">RTX 3080</a>、<a href="/combo/rtx-3070ti-pico4/">RTX 3070 Ti</a>、<a href="/combo/rtx-3070-pico4/">RTX 3070</a>、<a href="/combo/rtx-3060ti-pico4/">RTX 3060 Ti</a>、<a href="/combo/rtx-3060-pico4/">RTX 3060</a>、<a href="/combo/rtx-2080ti-pico4/">RTX 2080 Ti</a>、<a href="/combo/rtx-2080s-pico4/">RTX 2080 Super</a>、<a href="/combo/rtx-2080-pico4/">RTX 2080</a>、<a href="/combo/rtx-2070s-pico4/">RTX 2070 Super</a>、<a href="/combo/rtx-2070-pico4/">RTX 2070</a>、<a href="/combo/rtx-2060s-pico4/">RTX 2060 Super</a>、<a href="/combo/rtx-2060-pico4/">RTX 2060</a>、<a href="/combo/gtx-1660ti-pico4/">GTX 1660 Ti</a>、<a href="/combo/gtx-1660s-pico4/">GTX 1660 Super</a>、<a href="/combo/gtx-1660-pico4/">GTX 1660</a>、<a href="/combo/gtx-1650s-pico4/">GTX 1650 Super</a>、<a href="/combo/gtx-1650-pico4/">GTX 1650</a>、<a href="/combo/gtx-1080ti-pico4/">GTX 1080 Ti</a>、<a href="/combo/gtx-1080-pico4/">GTX 1080</a>、<a href="/combo/gtx-1070ti-pico4/">GTX 1070 Ti</a>、<a href="/combo/gtx-1070-pico4/">GTX 1070</a>、<a href="/combo/gtx-1060-pico4/">GTX 1060</a>、<a href="/combo/rx-7900xtx-pico4/">RX 7900 XTX</a>、<a href="/combo/rx-7900xt-pico4/">RX 7900 XT</a>、<a href="/combo/rx-7800xt-pico4/">RX 7800 XT</a>、<a href="/combo/rx-7700xt-pico4/">RX 7700 XT</a>、<a href="/combo/rx-7600-pico4/">RX 7600</a>、<a href="/combo/rx-6950xt-pico4/">RX 6950 XT</a>、<a href="/combo/rx-6900xt-pico4/">RX 6900 XT</a>、<a href="/combo/rx-6800xt-pico4/">RX 6800 XT</a>、<a href="/combo/rx-6700xt-pico4/">RX 6700 XT</a></td></tr></tbody></table></div>
+</section><section class="section">
+<h2>和其他头显对比</h2>
+<ul class="linklist"><li><a href="/compare/quest3-vs-pico4/">PICO 4 对比 Meta Quest 3</a></li><li><a href="/compare/quest3s-vs-pico4/">PICO 4 对比 Meta Quest 3S</a></li><li><a href="/compare/pico4-vs-pico4ultra/">PICO 4 对比 PICO 4 Ultra</a></li></ul>
+</section><p class="fine"><a href="/rig/?headset=pico4">用串流诊断改条件</a> · <a href="/headsets/">头显对照</a> · <a href="/hardware/">更多头显和设备</a></p><section class="sources"><h2>资料来源</h2><ul><li><a href="https://www.picoxr.com/products/pico4-ultra" target="_blank" rel="noreferrer">PICO 4 Ultra 产品页</a> · 厂商文档。官方写明 PC 串流使用 AV1，并称压缩效率高于 HEVC。页面没有给出具体码率。</li><li><a href="https://github.com/guygodin/VirtualDesktop/releases/tag/v1.29.0" target="_blank" rel="noreferrer">Virtual Desktop 1.29.0 发布说明</a> · Virtual Desktop 说明。Quest 3 增加了 AV1 和 AV1 10-bit，需要 NVIDIA 40 系或 AMD 7000 系显卡。</li></ul></section>
+    </main>
+    <footer class="site-footer">
+      <p class="fine">按 90Hz 和头显默认分辨率估算。码率上限来自 Virtual Desktop 的公开说明，网络数字是经验值，不是实测。不预测某一款游戏的帧率。</p>
+      <p class="fine">数据更新于 2026-11-09 · <a href="/table/">能力表与出处</a> · <a href="/rig/">串流诊断</a> · <a href="/combo/">全部组合</a></p>
+    </footer>
+  </div>
+</body>
+</html>

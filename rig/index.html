@@ -4,7 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>串流诊断 · WMAVR</title>
-  <meta name="description" content="选择显卡、头显、Wi-Fi 和常玩的内容，看 PCVR 串流卡在哪，该用哪种编码。">
+  <meta name="description" content="选显卡、头显、Wi-Fi 和常玩的内容，看这套 PCVR 串流卡在哪、该用哪种编码和码率。结果就在网址里，可直接分享。">
+  <meta property="og:title" content="串流诊断 · WMAVR">
+  <meta property="og:description" content="选显卡、头显、Wi-Fi 和场景，5 秒看出卡在哪、该用哪种编码和码率。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://wmavr.com/rig/">
   <link rel="canonical" href="https://wmavr.com/rig/">
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../css/app.css">
@@ -22,7 +26,7 @@
         </nav>
       </div>
       <h1>串流诊断</h1>
-      <p class="lede">选好显卡、头显、Wi-Fi 和常玩的内容，看建议的编码和码率。</p>
+      <p class="lede">选好显卡、头显、Wi-Fi 和常玩的内容，5 秒看出卡在哪、该用哪种编码和码率。</p>
       <p class="banner">按 90Hz 和头显默认分辨率估算，不是当场测速，也不预测某一款游戏的帧率。</p>
     </header>
 
@@ -70,8 +74,10 @@
         </div>
         <div class="actions">
           <button type="button" id="copy" class="primary" disabled>复制结果</button>
+          <button type="button" id="link" disabled>复制链接</button>
           <button type="button" id="image" disabled>保存图片</button>
         </div>
+        <p class="fine">结果就写在这个网址里。复制链接发给别人，打开就是同一套配置。</p>
       </aside>
     </div>
 
@@ -83,6 +89,7 @@
   </div>
   <noscript><p>请开启 JavaScript 后再使用。</p></noscript>
   <script src="../js/catalog.js"></script>
+  <script src="../js/rigurl.js"></script>
   <script src="../js/diagnose.js"></script>
   <script src="../js/app.js"></script>
 </body>

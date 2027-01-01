@@ -125,6 +125,8 @@ a { color: var(--accent); }
 
 .card:hover, .card:focus-visible { border-color: var(--accent); }
 
+.card.primary { border-color: rgba(214, 255, 74, 0.42); }
+
 .glyph {
   display: grid;
   place-items: center;
@@ -142,45 +144,38 @@ a { color: var(--accent); }
 
 .card span { color: var(--muted); }
 
-.news-block { margin-top: 36px; }
+.intake-block { margin-top: 36px; }
 
-.news-head {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  align-items: baseline;
-  gap: 8px 18px;
-}
+.intake-head h2 { margin: 0; font-size: 22px; }
 
-.news-head h2 { margin: 0; font-size: 22px; }
+.intake-head p { margin: 4px 0 0; color: var(--muted); }
 
-.news-head p { margin: 0; color: var(--muted); }
+.intake-list { list-style: none; margin: 8px 0 0; padding: 0; }
 
-.news-list { list-style: none; margin: 8px 0 0; padding: 0; }
-
-.news-list li {
+.intake-list li {
   display: grid;
-  grid-template-columns: 6.5rem 1fr;
+  grid-template-columns: auto 1fr;
   gap: 12px;
-  align-items: baseline;
+  align-items: start;
   padding: 14px 0;
   border-top: 1px solid var(--line);
 }
 
-.news-meta {
-  color: var(--accent);
-  font-variant-numeric: tabular-nums;
-}
-
-.news-list a {
+.intake-list a {
   color: var(--text);
   text-decoration: none;
   font-weight: 700;
 }
 
-.news-list a:hover, .news-list a:focus-visible { color: var(--accent); }
+.intake-list a:hover, .intake-list a:focus-visible { color: var(--accent); }
 
-.news-source { margin-left: 8px; color: var(--muted); font-weight: 400; }
+.intake-list small {
+  display: block;
+  color: var(--muted);
+  font-weight: 400;
+}
+
+.intake-foot { margin: 12px 0 0; }
 
 .hint { margin: 8px 0 0; }
 
@@ -523,11 +518,112 @@ button.guide-card .fine { margin: 0; }
   font-size: 13px;
 }
 
+/* 生成页：面包屑、区块、表格内链接、图注 */
+.crumbs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 0 0 10px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.crumbs a { color: var(--muted); text-decoration: none; }
+.crumbs a:hover, .crumbs a:focus-visible { color: var(--accent); }
+.crumbs span[aria-hidden="true"] { color: var(--line); }
+.crumbs [aria-current="page"] { color: var(--text); }
+
+.section { margin-top: 30px; }
+.section > h2 { margin: 0 0 8px; font-size: 22px; }
+.section > p.fine { margin: 0 0 8px; }
+.section h3 { margin: 18px 0 6px; font-size: 16px; }
+
+.sheet a {
+  color: var(--text);
+  text-decoration: underline;
+  text-decoration-color: var(--line);
+  text-underline-offset: 2px;
+}
+
+.sheet a:hover, .sheet a:focus-visible {
+  color: var(--accent);
+  text-decoration-color: var(--accent);
+}
+
+.sheet td.note { color: var(--muted); font-size: 14px; }
+.sheet.combo { min-width: 820px; }
+
+.cell { display: block; font-variant-numeric: tabular-nums; }
+.cell strong { font-weight: 700; }
+
+.flag {
+  display: block;
+  margin-top: 2px;
+  color: var(--warn);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.ticks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  margin: 10px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.ticks li { display: flex; align-items: center; gap: 8px; }
+
+.plain { margin: 8px 0 0; padding-left: 18px; }
+.plain li { margin: 6px 0; }
+
+.linklist {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 16px;
+  margin: 10px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.linklist a {
+  color: var(--text);
+  text-decoration: none;
+  border-bottom: 1px solid var(--line);
+}
+
+.linklist a:hover, .linklist a:focus-visible {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+
+.hw-figure { margin: 0 0 20px; max-width: 300px; }
+
+.hw-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: #f7f8f1;
+}
+
+.hw-figure figcaption { margin-top: 6px; color: var(--muted); font-size: 13px; }
+
+.site-footer {
+  margin-top: 44px;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+}
+
+.site-footer p { margin: 6px 0; }
+
 @media (max-width: 800px) {
   .layout { grid-template-columns: 1fr; }
   .result-card { position: static; }
   .brand { display: block; }
-  .news-list li { grid-template-columns: 1fr; gap: 2px; }
+  .intake-list li { grid-template-columns: 1fr; gap: 6px; }
 }
 
 @media (prefers-reduced-motion: reduce) {

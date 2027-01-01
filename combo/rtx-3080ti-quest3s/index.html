@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RTX 3080 Ti + Meta Quest 3S 串流：编码和码率</title>
+  <meta name="description" content="RTX 3080 Ti 配 Meta Quest 3S：节奏 / 竞速用 H.264，暗场景用 HEVC（卡在显卡），模拟器用 H.264。按 Wi-Fi 6E、电脑用网线估算。">
+  <meta property="og:title" content="RTX 3080 Ti + Meta Quest 3S 串流：编码和码率">
+  <meta property="og:description" content="RTX 3080 Ti 配 Meta Quest 3S：节奏 / 竞速用 H.264，暗场景用 HEVC（卡在显卡），模拟器用 H.264。按 Wi-Fi 6E、电脑用网线估算。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://wmavr.com/combo/rtx-3080ti-quest3s/">
+  <link rel="canonical" href="https://wmavr.com/combo/rtx-3080ti-quest3s/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/app.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"RTX 3080 Ti + Meta Quest 3S 串流：编码和码率","description":"RTX 3080 Ti 配 Meta Quest 3S：节奏 / 竞速用 H.264，暗场景用 HEVC（卡在显卡），模拟器用 H.264。按 Wi-Fi 6E、电脑用网线估算。","url":"https://wmavr.com/combo/rtx-3080ti-quest3s/","inLanguage":"zh-CN","isPartOf":{"@type":"WebSite","name":"WMAVR","url":"https://wmavr.com/"},"dateModified":"2026-11-09"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://wmavr.com/"},{"@type":"ListItem","position":2,"name":"组合","item":"https://wmavr.com/combo/"},{"@type":"ListItem","position":3,"name":"RTX 3080 Ti + Meta Quest 3S","item":"https://wmavr.com/combo/rtx-3080ti-quest3s/"}]}</script>
+</head>
+<body>
+  <div class="wrap">
+    <header class="site-header">
+      <div class="brand">
+        <a class="logo-link" href="/" aria-label="wmavr"><img src="/img/wordmark.svg" alt=""></a>
+        <nav class="nav" aria-label="栏目">
+          <a href="/">首页</a>
+          <a href="/rig/">串流诊断</a>
+          <a href="/hardware/">硬件</a>
+          <a href="/directory/">资源目录</a>
+        </nav>
+      </div>
+      <nav class="crumbs" aria-label="面包屑"><a href="/">首页</a><span aria-hidden="true">/</span><a href="/combo/">组合</a><span aria-hidden="true">/</span><span aria-current="page">RTX 3080 Ti + Meta Quest 3S</span></nav>
+      <h1>RTX 3080 Ti 配 Meta Quest 3S：串流用哪种编码、码率多少</h1>
+      <p class="lede">RTX 3080 Ti 加 Meta Quest 3S：下面按 Wi-Fi 6E、电脑用网线估算，再列出换网络和换接法后的变化。</p>
+    </header>
+    <main>
+<section class="section">
+<h2>结论</h2>
+<p class="fine">按 Wi-Fi 6E、电脑用网线估算。左起是场景、建议编码、码率、卡点和原因。</p>
+<div class="table-wrap"><table class="sheet"><thead><tr><th scope="col">场景</th><th scope="col">建议编码</th><th scope="col">码率</th><th scope="col">卡点</th><th scope="col">为什么</th></tr></thead><tbody><tr><th scope="row">节奏 / 竞速</th><td><strong>H.264</strong></td><td>没有公开数字</td><td class="yes">没有明显卡点</td><td class="note">节奏和竞速优先 H.264。动作快的内容更适合高码率 H.264+。</td></tr><tr><th scope="row">暗场景</th><td><strong>HEVC</strong></td><td>上限 200 Mbps</td><td class="no">卡在显卡</td><td class="note">暗场景更适合 AV1。当前组合用不上，改为 HEVC。</td></tr><tr><th scope="row">模拟器</th><td><strong>H.264</strong></td><td>没有公开数字</td><td class="yes">没有明显卡点</td><td class="note">模拟器看重码率，所以用 H.264。这台头显没有公开上限，这里不写具体数字。</td></tr></tbody></table></div>
+</section><section class="section">
+<h2>换网络和接法</h2>
+<p class="fine">同一个组合，换 Wi-Fi 档位和电脑接法后的建议编码与码率。小字是卡点。网络数字是经验值，不是实测。</p>
+<div class="table-wrap"><table class="sheet"><thead><tr><th scope="col">网络与接法</th><th scope="col">节奏 / 竞速</th><th scope="col">暗场景</th><th scope="col">模拟器</th></tr></thead><tbody><tr><th scope="row">Wi-Fi 6E · 电脑用网线</th><td><span class="cell"><strong>H.264</strong> 没有公开数字</span></td><td><span class="cell"><strong>HEVC</strong> 上限 200 Mbps<small class="flag">卡在显卡</small></span></td><td><span class="cell"><strong>H.264</strong> 没有公开数字</span></td></tr><tr><th scope="row">Wi-Fi 6E · 电脑也走 Wi-Fi</th><td><span class="cell"><strong>HEVC</strong> 上限 200 Mbps<small class="flag">卡在网络</small></span></td><td><span class="cell"><strong>HEVC</strong> 上限 200 Mbps<small class="flag">卡在显卡</small></span></td><td><span class="cell"><strong>HEVC</strong> 上限 200 Mbps<small class="flag">卡在网络</small></span></td></tr><tr><th scope="row">Wi-Fi 6 · 电脑用网线</th><td><span class="cell"><strong>HEVC</strong> 上限 200 Mbps<small class="flag">卡在网络</small></span></td><td><span class="cell"><strong>HEVC</strong> 上限 200 Mbps<small class="flag">卡在显卡</small></span></td><td><span class="cell"><strong>HEVC</strong> 上限 200 Mbps<small class="flag">卡在网络</small></span></td></tr><tr><th scope="row">Wi-Fi 6 · 电脑也走 Wi-Fi</th><td><span class="cell"><strong>HEVC</strong> 建议不超过 120 Mbps<small class="flag">卡在网络</small></span></td><td><span class="cell"><strong>HEVC</strong> 建议不超过 120 Mbps<small class="flag">卡在显卡</small></span></td><td><span class="cell"><strong>HEVC</strong> 建议不超过 120 Mbps<small class="flag">卡在网络</small></span></td></tr><tr><th scope="row">Wi-Fi 5 · 电脑用网线</th><td><span class="cell"><strong>HEVC</strong> 建议不超过 150 Mbps<small class="flag">卡在网络</small></span></td><td><span class="cell"><strong>HEVC</strong> 建议不超过 150 Mbps<small class="flag">卡在显卡</small></span></td><td><span class="cell"><strong>HEVC</strong> 建议不超过 150 Mbps<small class="flag">卡在网络</small></span></td></tr><tr><th scope="row">Wi-Fi 5 · 电脑也走 Wi-Fi</th><td><span class="cell"><strong>HEVC</strong> 建议不超过 80 Mbps<small class="flag">卡在网络</small></span></td><td><span class="cell"><strong>HEVC</strong> 建议不超过 80 Mbps<small class="flag">卡在显卡</small></span></td><td><span class="cell"><strong>HEVC</strong> 建议不超过 80 Mbps<small class="flag">卡在网络</small></span></td></tr></tbody></table></div>
+</section><section class="section">
+<h2>编码能力对照</h2>
+<p class="fine">显卡能编、头显能解，两者都有才用得上这个编码。</p>
+<div class="table-wrap"><table class="sheet"><thead><tr><th scope="col">编码</th><th scope="col">显卡能编</th><th scope="col">头显能解</th><th scope="col">头显码率上限</th></tr></thead><tbody><tr><th scope="row">AV1</th><td class="no">不能</td><td class="yes">支持</td><td>200 Mbps</td></tr><tr><th scope="row">HEVC</th><td class="yes">能</td><td class="yes">支持</td><td>200 Mbps</td></tr><tr><th scope="row">H.264</th><td class="yes">能</td><td class="yes">支持</td><td>没有公开数字</td></tr></tbody></table></div>
+</section><p class="fine">要按自己的网络重算，打开 <a href="/rig/?gpu=rtx-3080ti&amp;headset=quest3s&amp;network=wifi6e&amp;scene=dark&amp;backhaul=ethernet">串流诊断里的这一组</a>。码率上限来自 Virtual Desktop，不要直接填到 Air Link 或 Steam Link。</p><section class="section">
+<h2>同一张显卡，换头显</h2>
+<ul class="linklist"><li><a href="/combo/rtx-3080ti-quest3/">RTX 3080 Ti + Meta Quest 3</a></li><li><a href="/combo/rtx-3080ti-pico4/">RTX 3080 Ti + PICO 4</a></li><li><a href="/combo/rtx-3080ti-pico4ultra/">RTX 3080 Ti + PICO 4 Ultra</a></li></ul>
+</section><section class="section">
+<h2>同一台头显，换同系列显卡</h2>
+<ul class="linklist"><li><a href="/combo/rtx-3090ti-quest3s/">RTX 3090 Ti + Meta Quest 3S</a></li><li><a href="/combo/rtx-3090-quest3s/">RTX 3090 + Meta Quest 3S</a></li><li><a href="/combo/rtx-3080-quest3s/">RTX 3080 + Meta Quest 3S</a></li><li><a href="/combo/rtx-3070ti-quest3s/">RTX 3070 Ti + Meta Quest 3S</a></li><li><a href="/combo/rtx-3070-quest3s/">RTX 3070 + Meta Quest 3S</a></li><li><a href="/combo/rtx-3060ti-quest3s/">RTX 3060 Ti + Meta Quest 3S</a></li><li><a href="/combo/rtx-3060-quest3s/">RTX 3060 + Meta Quest 3S</a></li></ul>
+</section><p class="fine"><a href="/gpu/rtx-3080ti/">RTX 3080 Ti 显卡页</a> · <a href="/headset/quest3s/">Meta Quest 3S 头显页</a> · <a href="/combo/">全部 192 组组合</a></p><section class="sources"><h2>资料来源</h2><ul><li><a href="https://www.nvidia.com/en-eu/geforce/graphics-cards/compare/" target="_blank" rel="noreferrer">NVIDIA GeForce 世代对比</a> · 厂商文档。RTX 50 和 RTX 40 标明支持 AV1 编码，RTX 30 这一格是空的。</li><li><a href="https://docs.nvidia.com/video-technologies/video-codec-sdk/13.0/nvenc-application-note/" target="_blank" rel="noreferrer">NVIDIA NVENC Application Note</a> · 厂商文档。AV1 编码只有 Ada 和 Blackwell 有，Ampere、Turing、Pascal 没有。HEVC 从 Pascal 起有，H.264 这几代都有。桌面 RTX 20、30、40、50 和 GTX 10、16 按这个世代表归类，笔记本不单列。</li><li><a href="https://www.uploadvr.com/virtual-desktop-desk-passthrough-reduced-latency-first-class-environment/" target="_blank" rel="noreferrer">UploadVR：XR2 Gen 2 的高码率解码</a> · Virtual Desktop 说明。Quest 3、Quest 3S、PICO 4 Ultra 被一起列为 XR2 Gen 2。HEVC 和 AV1 上限写的是 200 Mbps。H.264 只写到 400 Mbps 以上的延迟优化，没有给 3S 和 Ultra 单独写上限。</li></ul></section>
+    </main>
+    <footer class="site-footer">
+      <p class="fine">按 90Hz 和头显默认分辨率估算。码率上限来自 Virtual Desktop 的公开说明，网络数字是经验值，不是实测。不预测某一款游戏的帧率。</p>
+      <p class="fine">数据更新于 2026-11-09 · <a href="/table/">能力表与出处</a> · <a href="/rig/">串流诊断</a> · <a href="/combo/">全部组合</a></p>
+    </footer>
+  </div>
+</body>
+</html>

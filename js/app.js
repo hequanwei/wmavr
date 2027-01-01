@@ -10,6 +10,7 @@
   var resultEl = document.querySelector("#result");
   var copyButton = document.querySelector("#copy");
   var imageButton = document.querySelector("#image");
+  var linkButton = document.querySelector("#link");
   var sourceList = document.querySelector("#source-list");
   var dataSet = null;
   var latest = null;
@@ -26,19 +27,21 @@
     .then(function (data) {
       dataSet = data;
       fillForm(data);
-      var savedGpu = restore();
+      var incoming = applyIncoming(data);
       renderSources(data.sources);
-      showDetection(data, savedGpu);
+      showDetection(data, incoming);
       form.addEventListener("change", onChange);
       copyButton.addEventListener("click", onCopy);
       imageButton.addEventListener("click", onImage);
+      linkButton.addEventListener("click", onLink);
       useDetected.addEventListener("click", function () {
         if (!detectedId) return;
         gpuSelect.value = detectedId;
         onChange();
-        showDetection(dataSet, detectedId);
+        showDetection(dataSet, { gpuId: gpuSelect.value, fromUrl: false });
       });
       evaluate();
+      syncUrl();
     })
     .catch(function () {
       resultEl.className = "result tone-unknown";
@@ -105,26 +108,51 @@
       /* private mode */
     }
     evaluate();
+    syncUrl();
     if (dataSet) showDetection(dataSet, gpuSelect.value);
   }
 
-  function restore() {
-    var raw = null;
-    try { raw = localStorage.getItem(STORAGE_KEY); } catch (error) { raw = null; }
-    if (!raw) return "";
-    var saved = null;
-    try { saved = JSON.parse(raw); } catch (error) { return ""; }
-    if (!saved || typeof saved !== "object") return "";
-    if (saved.gpuId) gpuSelect.value = saved.gpuId;
-    check("headset", saved.headsetId);
-    check("network", saved.networkId);
-    check("scene", saved.sceneId);
-    if (saved.ethernet === true) check("backhaul", "ethernet");
-    if (saved.ethernet === false) check("backhaul", "wireless");
-    return saved.gpuId || "";
+  function applyIncoming(data) {
+    var fromUrl = window.WmavrRigUrl.fromSearch(data, window.location.search);
+    if (window.WmavrRigUrl.hasAny(fromUrl)) {
+      applyInput(fromUrl);
+      return { gpuId: fromUrl.gpuId || "", fromUrl: true };
+    }
+    var saved = readSaved();
+    if (!saved) return { gpuId: "", fromUrl: false };
+    applyInput(saved);
+    return { gpuId: saved.gpuId || "", fromUrl: false };
   }
 
-  function showDetection(data, savedGpu) {
+  function readSaved() {
+    var raw = null;
+    try { raw = localStorage.getItem(STORAGE_KEY); } catch (error) { raw = null; }
+    if (!raw) return null;
+    var saved = null;
+    try { saved = JSON.parse(raw); } catch (error) { return null; }
+    if (!saved || typeof saved !== "object") return null;
+    return saved;
+  }
+
+  function applyInput(input) {
+    if (input.gpuId) gpuSelect.value = input.gpuId;
+    check("headset", input.headsetId);
+    check("network", input.networkId);
+    check("scene", input.sceneId);
+    if (input.ethernet === true) check("backhaul", "ethernet");
+    if (input.ethernet === false) check("backhaul", "wireless");
+  }
+
+  function syncUrl() {
+    if (!window.history || !window.history.replaceState) return;
+    var query = window.WmavrRigUrl.mergeSearch(readInput(), window.location.search);
+    var next = window.location.pathname + query + window.location.hash;
+    var now = window.location.pathname + window.location.search + window.location.hash;
+    if (next !== now) window.history.replaceState(null, "", next);
+  }
+
+  function showDetection(data, incoming) {
+    incoming = incoming || { gpuId: "", fromUrl: false };
     var reading = window.WmavrCatalog.matchGpu(data.gpus, window.WmavrCatalog.readRenderer());
     detectedId = reading.kind === "match" ? reading.gpu.id : "";
     if (reading.kind === "unread") {
@@ -133,8 +161,12 @@
       hintEl.textContent = "识别到的是笔记本显卡，列表里只有桌面卡，请手动选择。";
     } else if (reading.kind === "match") {
       hintEl.textContent = "已识别为 " + reading.gpu.name + "。";
-      if (!savedGpu) gpuSelect.value = reading.gpu.id;
-      else if (savedGpu !== reading.gpu.id) hintEl.textContent += "当前用的是你上次选的型号。";
+      if (!incoming.gpuId) {
+        gpuSelect.value = reading.gpu.id;
+        hintEl.textContent += "已帮你选上。";
+      } else if (incoming.gpuId !== reading.gpu.id) {
+        hintEl.textContent += incoming.fromUrl ? "当前按链接里选的型号算。" : "当前用的是你上次选的型号。";
+      }
     } else {
       hintEl.textContent = "识别到的显卡不在列表里，请手动选择。";
     }
@@ -157,13 +189,33 @@
     paint(latest);
   }
 
+  function missingList(input) {
+    var items = [];
+    if (!input.gpuId) items.push("显卡");
+    if (!input.headsetId) items.push("头显");
+    if (!input.networkId) items.push("Wi-Fi");
+    if (!input.sceneId) items.push("常玩的内容");
+    if (input.ethernet === null) items.push("电脑接法");
+    return items;
+  }
+
   function paint(result) {
     copyButton.disabled = !result || result.status === "incomplete";
     imageButton.disabled = copyButton.disabled;
+    if (linkButton) linkButton.disabled = copyButton.disabled;
     if (!result || result.status === "incomplete") {
+      document.title = "串流诊断 · WMAVR";
       resultEl.className = "result tone-incomplete";
-      resultEl.innerHTML = "<h2>还没选完</h2><p class=\"placeholder\">选完后，这里显示卡点和建议的码率。</p>";
+      var missing = missingList(readInput());
+      var placeholder = missing.length
+        ? "还差：" + missing.join("、") + "。选完就能看到卡点和建议的码率。"
+        : "选完后，这里显示卡点和建议的码率。";
+      resultEl.innerHTML = "<h2>还没选完</h2><p class=\"placeholder\"></p>";
+      resultEl.querySelector(".placeholder").textContent = placeholder;
       return;
+    }
+    if (result.selection) {
+      document.title = result.selection.gpu + " + " + result.selection.headset + " · 串流诊断 · WMAVR";
     }
     resultEl.className = "result tone-" + result.bottleneck.id;
     var rows = [
@@ -218,7 +270,7 @@
   }
 
   function onCopy() {
-    var text = window.WmavrDiagnose.copyText(latest);
+    var text = window.WmavrDiagnose.copyText(latest, window.location.href);
     var done = function () {
       copyButton.textContent = "已复制";
       window.setTimeout(function () { copyButton.textContent = "复制结果"; }, 1600);
@@ -227,6 +279,20 @@
       navigator.clipboard.writeText(text).then(done).catch(function () { fallbackCopy(text); done(); });
     } else {
       fallbackCopy(text);
+      done();
+    }
+  }
+
+  function onLink() {
+    var url = window.location.href;
+    var done = function () {
+      linkButton.textContent = "已复制";
+      window.setTimeout(function () { linkButton.textContent = "复制链接"; }, 1600);
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(done).catch(function () { fallbackCopy(url); done(); });
+    } else {
+      fallbackCopy(url);
       done();
     }
   }
@@ -241,6 +307,7 @@
   }
 
   function onImage() {
+    if (!latest || latest.status === "incomplete") return;
     var canvas = document.createElement("canvas");
     var ctx = canvas.getContext("2d");
     var text = window.WmavrDiagnose.copyText(latest);
@@ -277,12 +344,15 @@
       ctx.fillText(line, pad, pad + 32 + index * 42);
     });
     canvas.toBlob(function (blob) {
+      if (!blob) return;
       var url = URL.createObjectURL(blob);
       var link = document.createElement("a");
       link.href = url;
       link.download = "wmavr-" + latest.dataDate + ".png";
+      document.body.appendChild(link);
       link.click();
-      URL.revokeObjectURL(url);
+      link.remove();
+      window.setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
     });
   }
 })();

@@ -75,6 +75,9 @@ assert.ok(copied.indexOf("不预测某一款游戏的帧率") !== -1);
 assert.ok(copied.indexOf("https://wmavr.com/") !== -1);
 assert.ok(copied.indexOf("?") === -1);
 
+var shared = copyText(darkAv1, "https://wmavr.com/rig/?gpu=rtx-4070&headset=quest3");
+assert.ok(shared.indexOf("https://wmavr.com/rig/?gpu=rtx-4070&headset=quest3") !== -1);
+
 assert.strictEqual(run("rtx-4070", "quest3", "wifi6e", true, "missing").status, "incomplete");
 
 assert.strictEqual(darkAv1.alternates.length, 0);

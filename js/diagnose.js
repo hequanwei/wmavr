@@ -239,6 +239,7 @@
       }
     }
 
+    // 没有公开上限的编码，按网络上限 effective 参与比较：网络是唯一已知的约束。
     var effective = {};
     for (var n = 0; n < available.length; n += 1) {
       var id = available[n];
@@ -249,8 +250,9 @@
     if (bottleneckId === "none") {
       var idealMax = headset.maxBitrateMbps[ideal];
       var idealEffective = idealMax == null ? cap : Math.min(idealMax, cap);
-      if (ideal === "h264" && idealEffective < floor) bottleneckId = "network";
-      if (ideal === "av1" && idealEffective < starved) bottleneckId = "network";
+      // H.264 看高码率起步线，AV1 / HEVC 看有效上限下限。
+      var threshold = ideal === "h264" ? floor : starved;
+      if (idealEffective < threshold) bottleneckId = "network";
     }
 
     var chosen = pickCodec(scene.id, available, effective, floor);
@@ -298,7 +300,7 @@
     };
   }
 
-  function copyText(result) {
+  function copyText(result, link) {
     if (!result || result.status === "incomplete") return "";
     var lines = [
       "WMAVR 串流诊断 · " + result.dataDate,
@@ -326,7 +328,7 @@
       });
     }
     lines.push(result.disclaimer);
-    lines.push("https://wmavr.com/");
+    lines.push(link || "https://wmavr.com/");
     return lines.join("\n");
   }
 

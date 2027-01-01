@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HEVC 串流：哪些显卡能编、哪些头显能解</title>
+  <meta name="description" content="HEVC 硬件编码：48 张桌面显卡能编，4 台头显能解。看码率上限、适用场景和网络门槛。">
+  <meta property="og:title" content="HEVC 串流：哪些显卡能编、哪些头显能解">
+  <meta property="og:description" content="HEVC 硬件编码：48 张桌面显卡能编，4 台头显能解。看码率上限、适用场景和网络门槛。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://wmavr.com/codec/hevc/">
+  <link rel="canonical" href="https://wmavr.com/codec/hevc/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/app.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"HEVC 串流：哪些显卡能编、哪些头显能解","description":"HEVC 硬件编码：48 张桌面显卡能编，4 台头显能解。看码率上限、适用场景和网络门槛。","url":"https://wmavr.com/codec/hevc/","inLanguage":"zh-CN","isPartOf":{"@type":"WebSite","name":"WMAVR","url":"https://wmavr.com/"},"dateModified":"2026-11-09"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://wmavr.com/"},{"@type":"ListItem","position":2,"name":"编码","item":"https://wmavr.com/codec/"},{"@type":"ListItem","position":3,"name":"HEVC","item":"https://wmavr.com/codec/hevc/"}]}</script>
+</head>
+<body>
+  <div class="wrap">
+    <header class="site-header">
+      <div class="brand">
+        <a class="logo-link" href="/" aria-label="wmavr"><img src="/img/wordmark.svg" alt=""></a>
+        <nav class="nav" aria-label="栏目">
+          <a href="/">首页</a>
+          <a href="/rig/">串流诊断</a>
+          <a href="/hardware/">硬件</a>
+          <a href="/directory/">资源目录</a>
+        </nav>
+      </div>
+      <nav class="crumbs" aria-label="面包屑"><a href="/">首页</a><span aria-hidden="true">/</span><a href="/codec/">编码</a><span aria-hidden="true">/</span><span aria-current="page">HEVC</span></nav>
+      <h1>HEVC 串流：显卡编码与头显解码</h1>
+      <p class="lede">HEVC 是 PCVR 串流用到的编码格式。这站诊断里，它作为备选编码。下面是公开资料里的编码和解码支持。</p>
+    </header>
+    <main>
+<section class="section">
+<h2>头显解码</h2>
+<p class="fine">支持这个编码的头显才能用它。码率上限还是来自 Virtual Desktop。</p>
+<div class="table-wrap"><table class="sheet"><thead><tr><th scope="col">头显</th><th scope="col">能不能解</th><th scope="col">码率上限</th></tr></thead><tbody><tr><th scope="row"><a href="/headset/quest3/">Meta Quest 3</a></th><td class="yes">支持</td><td>200 Mbps</td></tr><tr><th scope="row"><a href="/headset/quest3s/">Meta Quest 3S</a></th><td class="yes">支持</td><td>200 Mbps</td></tr><tr><th scope="row"><a href="/headset/pico4/">PICO 4</a></th><td class="yes">支持</td><td>没有公开数字</td></tr><tr><th scope="row"><a href="/headset/pico4ultra/">PICO 4 Ultra</a></th><td class="yes">支持</td><td>200 Mbps</td></tr></tbody></table></div>
+</section><section class="section">
+<h2>显卡编码</h2>
+<p class="fine">按厂商文档的世代归类，表里 48 张桌面卡都写明了 HEVC 编码。</p>
+<p>48 张桌面卡里，有 48 张能硬件编码 HEVC。</p><ul class="linklist"><li><a href="/gpu/rtx-5090/">RTX 5090</a></li><li><a href="/gpu/rtx-5080/">RTX 5080</a></li><li><a href="/gpu/rtx-5070ti/">RTX 5070 Ti</a></li><li><a href="/gpu/rtx-5070/">RTX 5070</a></li><li><a href="/gpu/rtx-5060ti/">RTX 5060 Ti</a></li><li><a href="/gpu/rtx-4090/">RTX 4090</a></li><li><a href="/gpu/rtx-4080s/">RTX 4080 Super</a></li><li><a href="/gpu/rtx-4080/">RTX 4080</a></li><li><a href="/gpu/rtx-4070tis/">RTX 4070 Ti Super</a></li><li><a href="/gpu/rtx-4070ti/">RTX 4070 Ti</a></li><li><a href="/gpu/rtx-4070s/">RTX 4070 Super</a></li><li><a href="/gpu/rtx-4070/">RTX 4070</a></li><li><a href="/gpu/rtx-4060ti/">RTX 4060 Ti</a></li><li><a href="/gpu/rtx-4060/">RTX 4060</a></li><li><a href="/gpu/rtx-3090ti/">RTX 3090 Ti</a></li><li><a href="/gpu/rtx-3090/">RTX 3090</a></li><li><a href="/gpu/rtx-3080ti/">RTX 3080 Ti</a></li><li><a href="/gpu/rtx-3080/">RTX 3080</a></li><li><a href="/gpu/rtx-3070ti/">RTX 3070 Ti</a></li><li><a href="/gpu/rtx-3070/">RTX 3070</a></li><li><a href="/gpu/rtx-3060ti/">RTX 3060 Ti</a></li><li><a href="/gpu/rtx-3060/">RTX 3060</a></li><li><a href="/gpu/rtx-2080ti/">RTX 2080 Ti</a></li><li><a href="/gpu/rtx-2080s/">RTX 2080 Super</a></li><li><a href="/gpu/rtx-2080/">RTX 2080</a></li><li><a href="/gpu/rtx-2070s/">RTX 2070 Super</a></li><li><a href="/gpu/rtx-2070/">RTX 2070</a></li><li><a href="/gpu/rtx-2060s/">RTX 2060 Super</a></li><li><a href="/gpu/rtx-2060/">RTX 2060</a></li><li><a href="/gpu/gtx-1660ti/">GTX 1660 Ti</a></li><li><a href="/gpu/gtx-1660s/">GTX 1660 Super</a></li><li><a href="/gpu/gtx-1660/">GTX 1660</a></li><li><a href="/gpu/gtx-1650s/">GTX 1650 Super</a></li><li><a href="/gpu/gtx-1650/">GTX 1650</a></li><li><a href="/gpu/gtx-1080ti/">GTX 1080 Ti</a></li><li><a href="/gpu/gtx-1080/">GTX 1080</a></li><li><a href="/gpu/gtx-1070ti/">GTX 1070 Ti</a></li><li><a href="/gpu/gtx-1070/">GTX 1070</a></li><li><a href="/gpu/gtx-1060/">GTX 1060</a></li><li><a href="/gpu/rx-7900xtx/">RX 7900 XTX</a></li><li><a href="/gpu/rx-7900xt/">RX 7900 XT</a></li><li><a href="/gpu/rx-7800xt/">RX 7800 XT</a></li><li><a href="/gpu/rx-7700xt/">RX 7700 XT</a></li><li><a href="/gpu/rx-7600/">RX 7600</a></li><li><a href="/gpu/rx-6950xt/">RX 6950 XT</a></li><li><a href="/gpu/rx-6900xt/">RX 6900 XT</a></li><li><a href="/gpu/rx-6800xt/">RX 6800 XT</a></li><li><a href="/gpu/rx-6700xt/">RX 6700 XT</a></li></ul>
+</section><section class="section">
+<h2>什么场景优先用</h2>
+<p class="fine">「节奏 / 竞速」首选 H.264；「暗场景」首选 AV1；「模拟器」首选 H.264。显卡或网络跟不上首选时，才会落到 HEVC 或其他备选。</p>
+</section><section class="section">
+<h2>码率和网络门槛</h2>
+<p>支持 HEVC 的头显里，Meta Quest 3 上限 200 Mbps；Meta Quest 3S 上限 200 Mbps；PICO 4 没有公开数字；PICO 4 Ultra 上限 200 Mbps。</p><p>HEVC 的有效上限低于 100 Mbps 时，这站按卡在网络算。三档 Wi-Fi 和两种接法里，只有 Wi-Fi 5 · 电脑也走 Wi-Fi 低于这条线。</p><p class="fine">这些码率没有实验室测量，是按 Virtual Desktop 的接法估的。电脑用网线接回路由器，头显走 5 GHz 或 6 GHz。H.264+ 到 400–500 Mbps，需要比较干净的 6 GHz。电脑如果也走 Wi-Fi，可用码率会低一截。</p><p class="fine"><a href="/table/">完整能力表与出处</a> · <a href="/wifi/">网络参考</a></p>
+</section><p class="fine"><a href="/gpu/">全部显卡</a> · <a href="/headsets/">全部头显</a> · <a href="/combo/">显卡与头显组合</a> · <a href="/rig/">去串流诊断</a></p><section class="sources"><h2>资料来源</h2><ul><li><a href="https://github.com/guygodin/VirtualDesktop/releases/tag/v1.29.0" target="_blank" rel="noreferrer">Virtual Desktop 1.29.0 发布说明</a> · Virtual Desktop 说明。Quest 3 增加了 AV1 和 AV1 10-bit，需要 NVIDIA 40 系或 AMD 7000 系显卡。</li><li><a href="https://www.uploadvr.com/virtual-desktops-vdxr-runtime/" target="_blank" rel="noreferrer">UploadVR：Quest 3 的 H.264+ 到 500 Mbps</a> · Virtual Desktop 说明。转述 Guy Godin：Quest 3 的 H.264+ 上限 500 Mbps，此前其他头显是 400 Mbps。AV1 和 HEVC 上限都是 200 Mbps。动作快用 H.264+，其余多数情况用 AV1。</li><li><a href="https://www.uploadvr.com/virtual-desktop-desk-passthrough-reduced-latency-first-class-environment/" target="_blank" rel="noreferrer">UploadVR：XR2 Gen 2 的高码率解码</a> · Virtual Desktop 说明。Quest 3、Quest 3S、PICO 4 Ultra 被一起列为 XR2 Gen 2。HEVC 和 AV1 上限写的是 200 Mbps。H.264 只写到 400 Mbps 以上的延迟优化，没有给 3S 和 Ultra 单独写上限。</li><li><a href="https://www.picoxr.com/products/pico4-ultra" target="_blank" rel="noreferrer">PICO 4 Ultra 产品页</a> · 厂商文档。官方写明 PC 串流使用 AV1，并称压缩效率高于 HEVC。页面没有给出具体码率。</li><li><a href="https://www.nvidia.com/en-eu/geforce/graphics-cards/compare/" target="_blank" rel="noreferrer">NVIDIA GeForce 世代对比</a> · 厂商文档。RTX 50 和 RTX 40 标明支持 AV1 编码，RTX 30 这一格是空的。</li><li><a href="https://docs.nvidia.com/video-technologies/video-codec-sdk/13.0/nvenc-application-note/" target="_blank" rel="noreferrer">NVIDIA NVENC Application Note</a> · 厂商文档。AV1 编码只有 Ada 和 Blackwell 有，Ampere、Turing、Pascal 没有。HEVC 从 Pascal 起有，H.264 这几代都有。桌面 RTX 20、30、40、50 和 GTX 10、16 按这个世代表归类，笔记本不单列。</li><li><a href="https://www.amd.com/en/products/software/adrenalin/video-streaming.html" target="_blank" rel="noreferrer">AMD Video and Streaming</a> · 厂商文档。RDNA 3 有 AV1 编码，RDNA 2 没有。RX 7000 按 RDNA 3 算，RX 6000 按 RDNA 2 算。</li><li><a href="https://github.com/GPUOpen-LibrariesAndSDKs/AMF/wiki/GPU-and-APU-HW-Features-and-Support" target="_blank" rel="noreferrer">AMD AMF：VCN 编码能力</a> · 厂商文档。VCN 4.0 起可以编 AV1。VCN 3.x 能编 HEVC 和 H.264，不能编 AV1。</li></ul></section>
+    </main>
+    <footer class="site-footer">
+      <p class="fine">按 90Hz 和头显默认分辨率估算。码率上限来自 Virtual Desktop 的公开说明，网络数字是经验值，不是实测。不预测某一款游戏的帧率。</p>
+      <p class="fine">数据更新于 2026-11-09 · <a href="/table/">能力表与出处</a> · <a href="/rig/">串流诊断</a> · <a href="/combo/">全部组合</a></p>
+    </footer>
+  </div>
+</body>
+</html>

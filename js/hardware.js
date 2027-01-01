@@ -37,6 +37,8 @@
       renderGuide(dataSet, deviceSet);
       renderCredits(dataSet, deviceSet);
       paint();
+      syncUrl(false);
+      openFromHash();
     })
     .catch(function () {
       resultEl.innerHTML = "<h2>页面数据没加载出来</h2><p>请刷新后再试。</p>";
@@ -59,17 +61,27 @@
   }
 
   function restore() {
+    var fromUrl = window.WmavrRigUrl.fromSearch(dataSet, window.location.search);
+    if (window.WmavrRigUrl.hasAny(fromUrl)) {
+      applyInput(fromUrl);
+      return;
+    }
     var raw = null;
     try { raw = localStorage.getItem(STORAGE_KEY); } catch (error) { raw = null; }
     if (!raw) return;
     var saved = null;
     try { saved = JSON.parse(raw); } catch (error) { return; }
     if (!saved || typeof saved !== "object") return;
-    if (saved.gpuId) gpuSelect.value = saved.gpuId;
-    if (saved.headsetId) headsetSelect.value = saved.headsetId;
-    if (saved.networkId) networkSelect.value = saved.networkId;
-    if (saved.sceneId) sceneSelect.value = saved.sceneId;
-    if (saved.ethernet === false) ethernetInput.checked = false;
+    applyInput(saved);
+  }
+
+  function applyInput(input) {
+    if (input.gpuId) gpuSelect.value = input.gpuId;
+    if (input.headsetId) headsetSelect.value = input.headsetId;
+    if (input.networkId) networkSelect.value = input.networkId;
+    if (input.sceneId) sceneSelect.value = input.sceneId;
+    if (input.ethernet === true) ethernetInput.checked = true;
+    if (input.ethernet === false) ethernetInput.checked = false;
   }
 
   function inputNow() {
@@ -90,6 +102,34 @@
   function onChange() {
     save();
     paint();
+    syncUrl(true);
+  }
+
+  function syncUrl(dropHash) {
+    var input = inputNow();
+    var own = input.gpuId ? input : {};
+    var query = window.WmavrRigUrl.mergeSearch(own, window.location.search);
+    if (window.history && window.history.replaceState) {
+      var hash = dropHash ? "" : window.location.hash;
+      var next = window.location.pathname + query + hash;
+      var now = window.location.pathname + window.location.search + window.location.hash;
+      if (next !== now) window.history.replaceState(null, "", next);
+    }
+    if (openRig) openRig.href = "/rig/" + (input.gpuId ? window.WmavrRigUrl.toQuery(input) : "");
+  }
+
+  function openFromHash() {
+    var hash = window.location.hash || "";
+    if (hash.indexOf("#device-") !== 0) return;
+    var id = hash.slice("#device-".length);
+    if (findByIdSafe(id)) showDevice(id, true);
+  }
+
+  function findByIdSafe(id) {
+    for (var i = 0; i < deviceSet.devices.length; i += 1) {
+      if (deviceSet.devices[i].id === id) return true;
+    }
+    return false;
   }
 
   function paint() {
@@ -286,6 +326,7 @@
         if (picked.getAttribute("data-kind") === "headset") headsetSelect.value = picked.getAttribute("data-id");
         save();
         paint();
+        syncUrl(false);
       }
       var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
       resultEl.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "nearest" });
@@ -298,6 +339,7 @@
     button.className = "guide-card";
     button.setAttribute("data-kind", kind);
     button.setAttribute("data-id", id);
+    if (kind === "device") button.id = "device-" + id;
     button.setAttribute("aria-pressed", "false");
     var title = document.createElement("strong");
     title.textContent = name;
@@ -353,7 +395,7 @@
     return null;
   }
 
-  function showDevice(id) {
+  function showDevice(id, quiet) {
     var device = findDevice(id);
     if (!device) return;
     pickedDeviceId = id;
@@ -363,6 +405,7 @@
     resultEl.querySelector("p").textContent = device.summary;
     resultEl.querySelector(".fine").textContent = device.maker + " · " + device.status + "。这台不进码率计算。";
     markSelected();
+    if (quiet) return;
     var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     resultEl.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "nearest" });
   }

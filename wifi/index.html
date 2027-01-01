@@ -3,11 +3,17 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>网络参考 · WMAVR</title>
-  <meta name="description" content="Wi-Fi 5、Wi-Fi 6、Wi-Fi 6E 串流时大概能用的码率。">
+  <title>网络参考：Wi-Fi 5、Wi-Fi 6、Wi-Fi 6E 串流码率</title>
+  <meta name="description" content="Wi-Fi 5、Wi-Fi 6、Wi-Fi 6E 在电脑用网线和电脑也走 Wi-Fi 时的参考码率。看每档网络能跑哪种编码。">
+  <meta property="og:title" content="网络参考：Wi-Fi 5、Wi-Fi 6、Wi-Fi 6E 串流码率">
+  <meta property="og:description" content="Wi-Fi 5、Wi-Fi 6、Wi-Fi 6E 在电脑用网线和电脑也走 Wi-Fi 时的参考码率。看每档网络能跑哪种编码。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://wmavr.com/wifi/">
   <link rel="canonical" href="https://wmavr.com/wifi/">
-  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="../css/app.css">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/app.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"网络参考：Wi-Fi 5、Wi-Fi 6、Wi-Fi 6E 串流码率","description":"Wi-Fi 5、Wi-Fi 6、Wi-Fi 6E 在电脑用网线和电脑也走 Wi-Fi 时的参考码率。看每档网络能跑哪种编码。","url":"https://wmavr.com/wifi/","inLanguage":"zh-CN","isPartOf":{"@type":"WebSite","name":"WMAVR","url":"https://wmavr.com/"},"dateModified":"2026-11-09"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://wmavr.com/"},{"@type":"ListItem","position":2,"name":"网络","item":"https://wmavr.com/wifi/"}]}</script>
 </head>
 <body>
   <div class="wrap">
@@ -21,13 +27,21 @@
           <a href="/directory/">资源目录</a>
         </nav>
       </div>
+      <nav class="crumbs" aria-label="面包屑"><a href="/">首页</a><span aria-hidden="true">/</span><span aria-current="page">网络</span></nav>
       <h1>网络参考</h1>
-      <p class="lede">三档 Wi-Fi 在串流时大概能用的码率。电脑用网线，和电脑也走 Wi-Fi，是两个数字。</p>
+      <p class="lede">三档 Wi-Fi 在电脑用网线和电脑也走 Wi-Fi 时的参考码率。都是经验值，不是实测。</p>
     </header>
-    <div id="board" class="compare"></div>
-    <p><a href="/rig/">去看串流诊断</a></p>
+    <main>
+<section class="section">
+<h2>三档 Wi-Fi</h2>
+<p class="fine">点档位看各头显能到的上限，以及会不会被网络卡住。</p>
+<div class="cards"><a class="card" href="/network/wifi6e/"><strong>Wi-Fi 6E</strong><span>电脑用网线时，可以放到头显自己的 H.264+ 上限。 电脑用网线 500 Mbps，电脑也走 Wi-Fi 200 Mbps。</span></a><a class="card" href="/network/wifi6/"><strong>Wi-Fi 6</strong><span>电脑用网线时，大致盖得住 200 Mbps，盖不住 400 Mbps 以上的 H.264+。 电脑用网线 200 Mbps，电脑也走 Wi-Fi 120 Mbps。</span></a><a class="card" href="/network/wifi5/"><strong>Wi-Fi 5</strong><span>通常到不了 H.264+ 的 400 Mbps。 电脑用网线 150 Mbps，电脑也走 Wi-Fi 80 Mbps。</span></a></div>
+</section><p class="fine">这些码率没有实验室测量，是按 Virtual Desktop 的接法估的。电脑用网线接回路由器，头显走 5 GHz 或 6 GHz。H.264+ 到 400–500 Mbps，需要比较干净的 6 GHz。电脑如果也走 Wi-Fi，可用码率会低一截。</p><p class="fine"><a href="/codec/">编码格式</a> · <a href="/combo/">显卡与头显组合</a> · <a href="/table/">能力表与出处</a></p>
+    </main>
+    <footer class="site-footer">
+      <p class="fine">按 90Hz 和头显默认分辨率估算。码率上限来自 Virtual Desktop 的公开说明，网络数字是经验值，不是实测。不预测某一款游戏的帧率。</p>
+      <p class="fine">数据更新于 2026-11-09 · <a href="/table/">能力表与出处</a> · <a href="/rig/">串流诊断</a> · <a href="/combo/">全部组合</a></p>
+    </footer>
   </div>
-  <script src="../js/catalog.js"></script>
-  <script src="../js/wifi.js"></script>
 </body>
 </html>
