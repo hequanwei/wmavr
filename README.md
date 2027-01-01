@@ -31,9 +31,9 @@ node scripts/verify.js
 
 ### 页面日期（lastmod）
 
-每个生成页的 `lastmod`、页脚“本页数据更新于”和 JSON-LD `dateModified` 取该页实际依赖的实体或规则里最新的 `updated`：
+每个生成页的 `lastmod`、页脚“本页数据更新于”和 JSON-LD `dateModified` 取该页实际依赖的实体、规则和出处里最新的 `updated`。依赖范围按页面内容确定：显卡页含该卡、全部头显、场景、Wi-Fi 6E、`rules`，以及页面底部「资料来源」里列出的 `sources` 条目；头显页、组合页、对比页、编码页同理，均为页面实际引用到的实体与出处；网络页和栏目页不列出处，只取相关实体与 `rules`。
 
-- 只改某一项数据时，在对应实体上加 `"updated": "YYYY-MM-DD"`（显卡、头显、场景、网络、`codecs.<id>`、`sources` 条目、`rules` 均可），只有用到它的页面会更新日期。
+- 只改某一项数据时，在对应实体上加 `"updated": "YYYY-MM-DD"`（显卡、头显、场景、网络、`codecs.<id>`、`sources` 条目、`rules` 均可），只有用到它的页面会更新日期。改 `sources` 条目只影响页面底部列出该出处的页面（例如改 `vd-1-29` 影响引用它的显卡页、头显页、组合页和编码页）。
 - 没写 `updated` 的实体回退到全局 `data.dataDate`；`dataDate` 只在全站假设、方法或规则变化时改。
 - `verify.js` 会校验所有 `updated` 与 sitemap `lastmod` 的格式，并确认 `lastmod` 与页面 JSON-LD 的 `dateModified` 一致。
 

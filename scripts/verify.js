@@ -58,6 +58,7 @@ var titles = {};
 var descriptions = {};
 var pageUrls = {};
 var pageDates = {};
+var pageHtml = {};
 
 files.forEach(function (file) {
   stats.pages += 1;
@@ -65,6 +66,7 @@ files.forEach(function (file) {
   var html = fs.readFileSync(file, "utf8");
   var pageUrl = urlForFile(rel);
   pageUrls[pageUrl] = true;
+  pageHtml[pageUrl] = html;
 
   var title = html.match(/<title>([\s\S]*?)<\/title>/);
   if (!title || !title[1].trim()) errors.push(rel + "：缺少 title");
@@ -127,6 +129,7 @@ if (!fs.existsSync(sitemapPath)) {
   var blocks = sitemap.match(/<url>[\s\S]*?<\/url>/g) || [];
   var seen = {};
   var lastmodCounts = {};
+  var lastmodByUrl = {};
   blocks.forEach(function (block) {
     var locTag = block.match(/<loc>([^<]+)<\/loc>/);
     var lastTag = block.match(/<lastmod>([^<]+)<\/lastmod>/);
@@ -147,6 +150,7 @@ if (!fs.existsSync(sitemapPath)) {
       errors.push("sitemap lastmod 缺失或格式不对：" + loc);
     } else {
       lastmodCounts[lastTag[1]] = (lastmodCounts[lastTag[1]] || 0) + 1;
+      lastmodByUrl[urlPath] = lastTag[1];
       if (pageDates[urlPath] && pageDates[urlPath] !== lastTag[1]) {
         errors.push("lastmod 与页面 dateModified 不一致：" + loc +
           "（sitemap " + lastTag[1] + "，页面 " + pageDates[urlPath] + "）");
@@ -160,6 +164,25 @@ if (!fs.existsSync(sitemapPath)) {
     return date + " × " + lastmodCounts[date];
   }).join("，"));
 }
+
+/* 生成页列出的出处 updated 必须计入该页 lastmod */
+(function checkSourceDates() {
+  var rig;
+  try { rig = readJson("data/rig.json"); } catch (error) { return; }
+  var generated = /^\/(?:gpu|headset|combo|compare|codec|network)\//;
+  Object.keys(pageHtml).forEach(function (pageUrl) {
+    if (!generated.test(pageUrl) || !lastmodByUrl[pageUrl]) return;
+    (rig.sources || []).forEach(function (source) {
+      if (!source.updated) return;
+      var href = 'href="' + String(source.url).replace(/&/g, "&amp;").replace(/"/g, "&quot;") + '"';
+      if (pageHtml[pageUrl].indexOf(href) === -1) return;
+      if (source.updated > lastmodByUrl[pageUrl]) {
+        errors.push("页面列出了出处 " + source.id + "（更新于 " + source.updated + "），但 lastmod 仍是 " +
+          lastmodByUrl[pageUrl] + "：" + pageUrl);
+      }
+    });
+  });
+})();
 
 if (!fs.existsSync(path.join(ROOT, "robots.txt"))) errors.push("缺少 robots.txt");
 

@@ -335,7 +335,7 @@ function gpuPage(gpu) {
   body += '<p class="fine"><a href="/gpu/">全部显卡</a> · <a href="/combo/">显卡与头显组合</a> · <a href="/table/">能力表与出处</a></p>';
   body += sourcesBlock(gpu.sourceIds);
 
-  var pageDate = latestDate([gpu, WIFI6E, RULES].concat(HEADSETS, SCENES));
+  var pageDate = latestDate([gpu, WIFI6E, RULES].concat(HEADSETS, SCENES, sourcesFor(gpu.sourceIds)));
   writePage(url, layout({
     url: url,
     title: title,
@@ -423,7 +423,7 @@ function headsetPage(headset) {
   body += '<p class="fine"><a href="/rig/?headset=' + esc(headset.id) + '">用串流诊断改条件</a> · <a href="/headsets/">头显对照</a> · <a href="/hardware/">更多头显和设备</a></p>';
   body += sourcesBlock(headset.sourceIds);
 
-  var pageDate = latestDate([headset, REF_AV1, REF_NO_AV1, WIFI6E, RULES].concat(GPUS, SCENES));
+  var pageDate = latestDate([headset, REF_AV1, REF_NO_AV1, WIFI6E, RULES].concat(GPUS, SCENES, sourcesFor(headset.sourceIds)));
   writePage(url, layout({
     url: url,
     title: title,
@@ -523,7 +523,7 @@ function comboPage(gpu, headset) {
 
   body += sourcesBlock(gpu.sourceIds.concat(headset.sourceIds));
 
-  var pageDate = latestDate([gpu, headset, RULES].concat(SCENES, NETWORKS));
+  var pageDate = latestDate([gpu, headset, RULES].concat(SCENES, NETWORKS, sourcesFor(gpu.sourceIds.concat(headset.sourceIds))));
   writePage(url, layout({
     url: url,
     title: title,
@@ -609,7 +609,7 @@ function comparePage(a, b, index) {
   body += '<p class="fine"><a href="/compare/">全部头显对比</a> · <a href="/combo/">显卡与头显组合</a> · <a href="/rig/">自己去串流诊断选</a></p>';
   body += sourcesBlock(a.sourceIds.concat(b.sourceIds));
 
-  var pageDate = latestDate([a, b, REF_AV1, REF_NO_AV1, WIFI6E, RULES].concat(SCENES));
+  var pageDate = latestDate([a, b, REF_AV1, REF_NO_AV1, WIFI6E, RULES].concat(SCENES, sourcesFor(a.sourceIds.concat(b.sourceIds))));
   writePage(url, layout({
     url: url,
     title: title,
@@ -715,7 +715,7 @@ function codecPage(codec) {
   sourceIds = sourceIds.concat(["nvidia-compare", "nvidia-nvenc", "amd-streaming", "amf-vcn"]);
   body += sourcesBlock(sourceIds);
 
-  var pageDate = latestDate([data.codecs[codec], RULES].concat(GPUS, HEADSETS, SCENES, NETWORKS));
+  var pageDate = latestDate([data.codecs[codec], RULES].concat(GPUS, HEADSETS, SCENES, NETWORKS, sourcesFor(sourceIds)));
   writePage(url, layout({
     url: url,
     title: title,
