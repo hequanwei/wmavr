@@ -38,7 +38,6 @@
         if (!detectedId) return;
         gpuSelect.value = detectedId;
         onChange();
-        showDetection(dataSet, { gpuId: gpuSelect.value, fromUrl: false });
       });
       evaluate();
       syncUrl();
@@ -109,7 +108,7 @@
     }
     evaluate();
     syncUrl();
-    if (dataSet) showDetection(dataSet, gpuSelect.value);
+    if (dataSet) showDetection(dataSet, { gpuId: gpuSelect.value, fromUrl: false, manual: true });
   }
 
   function applyIncoming(data) {
@@ -165,7 +164,9 @@
         gpuSelect.value = reading.gpu.id;
         hintEl.textContent += "已帮你选上。";
       } else if (incoming.gpuId !== reading.gpu.id) {
-        hintEl.textContent += incoming.fromUrl ? "当前按链接里选的型号算。" : "当前用的是你上次选的型号。";
+        if (incoming.fromUrl) hintEl.textContent += "当前按链接里选的型号算。";
+        else if (incoming.manual) hintEl.textContent += "当前按你选的型号算。";
+        else hintEl.textContent += "当前用的是你上次选的型号。";
       }
     } else {
       hintEl.textContent = "识别到的显卡不在列表里，请手动选择。";

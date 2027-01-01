@@ -27,7 +27,17 @@ node scripts/build.js
 node scripts/verify.js
 ```
 
-`scripts/verify.js` 会检查每个页面的标题、描述、canonical、JSON-LD、h1 数量、站内链接是否可解析、sitemap 是否与页面集合一致，以及 `data/*.json` 的内部引用（出处、编码、生成目录与数据 id 是否对应）。单元测试：
+`scripts/verify.js` 会检查每个页面的标题、描述、canonical、JSON-LD、h1 数量、站内链接是否可解析、sitemap 是否与页面集合一致，以及 `data/*.json` 的内部引用（出处、编码、生成目录与数据 id 是否对应）。
+
+### 页面日期（lastmod）
+
+每个生成页的 `lastmod`、页脚“本页数据更新于”和 JSON-LD `dateModified` 取该页实际依赖的实体或规则里最新的 `updated`：
+
+- 只改某一项数据时，在对应实体上加 `"updated": "YYYY-MM-DD"`（显卡、头显、场景、网络、`codecs.<id>`、`sources` 条目、`rules` 均可），只有用到它的页面会更新日期。
+- 没写 `updated` 的实体回退到全局 `data.dataDate`；`dataDate` 只在全站假设、方法或规则变化时改。
+- `verify.js` 会校验所有 `updated` 与 sitemap `lastmod` 的格式，并确认 `lastmod` 与页面 JSON-LD 的 `dateModified` 一致。
+
+单元测试：
 
 ```
 node js/catalog.test.js

@@ -31,6 +31,7 @@ function requireGpu(id) {
 }
 var REF_AV1 = requireGpu("rtx-4070");
 var REF_NO_AV1 = requireGpu("rtx-3070");
+var WIFI6E = find(NETWORKS, "wifi6e");
 
 var written = [];
 var breakdown = { gpu: 0, headset: 0, combo: 0, compare: 0, codec: 0, network: 0, hub: 0 };
@@ -177,7 +178,7 @@ function structuredData(opts) {
     url: SITE + opts.url,
     inLanguage: "zh-CN",
     isPartOf: { "@type": "WebSite", name: "WMAVR", url: SITE + "/" },
-    dateModified: data.dataDate
+    dateModified: opts.date || data.dataDate
   };
   var crumbs = {
     "@context": "https://schema.org",
@@ -230,18 +231,38 @@ function layout(opts) {
     "    <main>\n" + opts.body + "\n    </main>\n" +
     '    <footer class="site-footer">\n' +
     '      <p class="fine">按 90Hz 和头显默认分辨率估算。码率上限来自 Virtual Desktop 的公开说明，网络数字是经验值，不是实测。不预测某一款游戏的帧率。</p>\n' +
-    '      <p class="fine">数据更新于 ' + esc(data.dataDate) +
+    '      <p class="fine">本页数据更新于 ' + esc(opts.date || data.dataDate) +
     ' · <a href="/table/">能力表与出处</a> · <a href="/rig/">串流诊断</a> · <a href="/combo/">全部组合</a></p>\n' +
     "    </footer>\n" +
     "  </div>\n</body>\n</html>\n";
 }
 
-function writePage(urlPath, html, kind) {
+function writePage(urlPath, html, kind, date) {
   var file = path.join(ROOT, urlPath.replace(/^\//, ""), "index.html");
   fs.mkdirSync(path.dirname(file), { recursive: true });
   fs.writeFileSync(file, html, "utf8");
-  written.push({ loc: SITE + urlPath, lastmod: data.dataDate });
+  written.push({ loc: SITE + urlPath, lastmod: date || data.dataDate });
   if (kind) breakdown[kind] += 1;
+}
+
+/*
+ * 页面日期：取该页实际依赖的实体 / 规则里最新的 updated。
+ * 实体没写 updated 时回退到全局 dataDate，所以只改某一项数据时只给那一项加 updated 即可。
+ */
+var ISO_DATE = /^\d{4}-\d{2}-\d{2}$/;
+
+function dateOf(entity) {
+  return (entity && entity.updated) || data.dataDate;
+}
+
+function latestDate(items) {
+  var out = data.dataDate;
+  (items || []).forEach(function (item) {
+    if (!item) return;
+    var value = dateOf(item);
+    if (ISO_DATE.test(value) && value > out) out = value;
+  });
+  return out;
 }
 
 function pairSlug(a, b) {
@@ -314,6 +335,7 @@ function gpuPage(gpu) {
   body += '<p class="fine"><a href="/gpu/">全部显卡</a> · <a href="/combo/">显卡与头显组合</a> · <a href="/table/">能力表与出处</a></p>';
   body += sourcesBlock(gpu.sourceIds);
 
+  var pageDate = latestDate([gpu, WIFI6E, RULES].concat(HEADSETS, SCENES));
   writePage(url, layout({
     url: url,
     title: title,
@@ -325,8 +347,9 @@ function gpuPage(gpu) {
       { name: "显卡", path: "/gpu/" },
       { name: short, path: url }
     ],
-    body: body
-  }), "gpu");
+    body: body,
+    date: pageDate
+  }), "gpu", pageDate);
 }
 
 /* ------------------------------- 头显页 ------------------------------- */
@@ -400,6 +423,7 @@ function headsetPage(headset) {
   body += '<p class="fine"><a href="/rig/?headset=' + esc(headset.id) + '">用串流诊断改条件</a> · <a href="/headsets/">头显对照</a> · <a href="/hardware/">更多头显和设备</a></p>';
   body += sourcesBlock(headset.sourceIds);
 
+  var pageDate = latestDate([headset, REF_AV1, REF_NO_AV1, WIFI6E, RULES].concat(GPUS, SCENES));
   writePage(url, layout({
     url: url,
     title: title,
@@ -411,8 +435,9 @@ function headsetPage(headset) {
       { name: "头显", path: "/headsets/" },
       { name: headset.name, path: url }
     ],
-    body: body
-  }), "headset");
+    body: body,
+    date: pageDate
+  }), "headset", pageDate);
 }
 
 /* ------------------------------- 组合页 ------------------------------- */
@@ -498,6 +523,7 @@ function comboPage(gpu, headset) {
 
   body += sourcesBlock(gpu.sourceIds.concat(headset.sourceIds));
 
+  var pageDate = latestDate([gpu, headset, RULES].concat(SCENES, NETWORKS));
   writePage(url, layout({
     url: url,
     title: title,
@@ -509,8 +535,9 @@ function comboPage(gpu, headset) {
       { name: "组合", path: "/combo/" },
       { name: short + " + " + headset.name, path: url }
     ],
-    body: body
-  }), "combo");
+    body: body,
+    date: pageDate
+  }), "combo", pageDate);
 }
 
 /* ------------------------------- 对比页 ------------------------------- */
@@ -582,6 +609,7 @@ function comparePage(a, b, index) {
   body += '<p class="fine"><a href="/compare/">全部头显对比</a> · <a href="/combo/">显卡与头显组合</a> · <a href="/rig/">自己去串流诊断选</a></p>';
   body += sourcesBlock(a.sourceIds.concat(b.sourceIds));
 
+  var pageDate = latestDate([a, b, REF_AV1, REF_NO_AV1, WIFI6E, RULES].concat(SCENES));
   writePage(url, layout({
     url: url,
     title: title,
@@ -593,8 +621,9 @@ function comparePage(a, b, index) {
       { name: "头显对比", path: "/compare/" },
       { name: a.name + " 对比 " + b.name, path: url }
     ],
-    body: body
-  }), "compare");
+    body: body,
+    date: pageDate
+  }), "compare", pageDate);
 }
 
 /* ------------------------------- 编码页 ------------------------------- */
@@ -686,6 +715,7 @@ function codecPage(codec) {
   sourceIds = sourceIds.concat(["nvidia-compare", "nvidia-nvenc", "amd-streaming", "amf-vcn"]);
   body += sourcesBlock(sourceIds);
 
+  var pageDate = latestDate([data.codecs[codec], RULES].concat(GPUS, HEADSETS, SCENES, NETWORKS));
   writePage(url, layout({
     url: url,
     title: title,
@@ -697,8 +727,9 @@ function codecPage(codec) {
       { name: "编码", path: "/codec/" },
       { name: label, path: url }
     ],
-    body: body
-  }), "codec");
+    body: body,
+    date: pageDate
+  }), "codec", pageDate);
 }
 
 /* ------------------------------- 网络页 ------------------------------- */
@@ -759,8 +790,9 @@ function networkPage(net) {
     threshold
   );
 
+  var pageDate = latestDate([net, RULES].concat(HEADSETS, NETWORKS));
   body += '<p class="fine"><a href="/wifi/">三档网络对照</a> · <a href="/codec/">编码格式</a> · <a href="/combo/">显卡与头显组合</a> · <a href="/rig/">去串流诊断</a></p>';
-  body += '<section class="sources"><h2>说明</h2><p class="fine">' + esc(RULES.networkNote) + " 更新于 " + esc(data.dataDate) + "。</p></section>";
+  body += '<section class="sources"><h2>说明</h2><p class="fine">' + esc(RULES.networkNote) + " 更新于 " + esc(pageDate) + "。</p></section>";
 
   writePage(url, layout({
     url: url,
@@ -773,8 +805,9 @@ function networkPage(net) {
       { name: "网络", path: "/wifi/" },
       { name: short, path: url }
     ],
-    body: body
-  }), "network");
+    body: body,
+    date: pageDate
+  }), "network", pageDate);
 }
 
 /* ------------------------------- 栏目页 ------------------------------- */
@@ -801,6 +834,7 @@ function gpuIndexPage() {
   );
   body += '<p class="fine"><a href="/combo/">显卡与头显组合表</a> · <a href="/compare/">头显两两对比</a> · <a href="/codec/">编码格式</a> · <a href="/table/">能力表与出处</a></p>';
 
+  var pageDate = latestDate(GPUS);
   writePage("/gpu/", layout({
     url: "/gpu/",
     title: "显卡编码器：AV1、HEVC、H.264 支持一览",
@@ -811,8 +845,9 @@ function gpuIndexPage() {
       { name: "首页", path: "/" },
       { name: "显卡", path: "/gpu/" }
     ],
-    body: body
-  }), "hub");
+    body: body,
+    date: pageDate
+  }), "hub", pageDate);
 }
 
 function headsetsIndexPage() {
@@ -834,6 +869,7 @@ function headsetsIndexPage() {
   body += section("两两对比", "", linkList(pairs));
   body += '<p class="fine"><a href="/hardware/">更多头显和设备</a> · <a href="/combo/">显卡与头显组合</a> · <a href="/table/">能力表与出处</a></p>';
 
+  var pageDate = latestDate(HEADSETS);
   writePage("/headsets/", layout({
     url: "/headsets/",
     title: "头显串流对照：四台有公开码率上限的头显",
@@ -844,8 +880,9 @@ function headsetsIndexPage() {
       { name: "首页", path: "/" },
       { name: "头显", path: "/headsets/" }
     ],
-    body: body
-  }), "hub");
+    body: body,
+    date: pageDate
+  }), "hub", pageDate);
 }
 
 function wifiIndexPage() {
@@ -859,6 +896,7 @@ function wifiIndexPage() {
   body += '<p class="fine">' + esc(RULES.networkNote) + "</p>";
   body += '<p class="fine"><a href="/codec/">编码格式</a> · <a href="/combo/">显卡与头显组合</a> · <a href="/table/">能力表与出处</a></p>';
 
+  var pageDate = latestDate(NETWORKS.concat([RULES]));
   writePage("/wifi/", layout({
     url: "/wifi/",
     title: "网络参考：Wi-Fi 5、Wi-Fi 6、Wi-Fi 6E 串流码率",
@@ -869,8 +907,9 @@ function wifiIndexPage() {
       { name: "首页", path: "/" },
       { name: "网络", path: "/wifi/" }
     ],
-    body: body
-  }), "hub");
+    body: body,
+    date: pageDate
+  }), "hub", pageDate);
 }
 
 function compareIndexPage() {
@@ -888,6 +927,7 @@ function compareIndexPage() {
   var body = section("六组对比", "比的是串流解码、码率上限，以及同一张显卡下的结果。", cards);
   body += '<p class="fine"><a href="/headsets/">头显对照</a> · <a href="/combo/">显卡与头显组合</a> · <a href="/rig/">串流诊断</a></p>';
 
+  var pageDate = latestDate(HEADSETS);
   writePage("/compare/", layout({
     url: "/compare/",
     title: "头显对比：Quest 3、Quest 3S、PICO 4、PICO 4 Ultra",
@@ -898,8 +938,9 @@ function compareIndexPage() {
       { name: "首页", path: "/" },
       { name: "头显对比", path: "/compare/" }
     ],
-    body: body
-  }), "hub");
+    body: body,
+    date: pageDate
+  }), "hub", pageDate);
 }
 
 function codecIndexPage() {
@@ -913,6 +954,7 @@ function codecIndexPage() {
   var body = section("三种编码", "PCVR 串流用到的三种编码。", cards);
   body += '<p class="fine"><a href="/wifi/">网络参考</a> · <a href="/combo/">显卡与头显组合</a> · <a href="/table/">能力表与出处</a></p>';
 
+  var pageDate = latestDate(GPUS.concat(HEADSETS));
   writePage("/codec/", layout({
     url: "/codec/",
     title: "编码格式：AV1、HEVC、H.264 的编码和解码支持",
@@ -923,8 +965,9 @@ function codecIndexPage() {
       { name: "首页", path: "/" },
       { name: "编码", path: "/codec/" }
     ],
-    body: body
-  }), "hub");
+    body: body,
+    date: pageDate
+  }), "hub", pageDate);
 }
 
 function comboIndexPage() {
@@ -949,6 +992,7 @@ function comboIndexPage() {
   );
   body += '<p class="fine"><a href="/gpu/">全部显卡</a> · <a href="/headsets/">全部头显</a> · <a href="/compare/">头显对比</a> · <a href="/rig/">串流诊断</a></p>';
 
+  var pageDate = latestDate(GPUS.concat(HEADSETS, [WIFI6E, RULES]));
   writePage("/combo/", layout({
     url: "/combo/",
     title: "显卡与头显组合：串流编码和码率总表",
@@ -961,8 +1005,9 @@ function comboIndexPage() {
       { name: "首页", path: "/" },
       { name: "组合", path: "/combo/" }
     ],
-    body: body
-  }), "hub");
+    body: body,
+    date: pageDate
+  }), "hub", pageDate);
 }
 
 /* ------------------------------- 清理与索引 ------------------------------- */

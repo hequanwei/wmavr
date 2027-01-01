@@ -57,6 +57,7 @@ var files = walk(ROOT, []);
 var titles = {};
 var descriptions = {};
 var pageUrls = {};
+var pageDates = {};
 
 files.forEach(function (file) {
   stats.pages += 1;
@@ -94,8 +95,11 @@ files.forEach(function (file) {
   jsonBlocks.forEach(function (block) {
     var inner = block.replace(/^<script[^>]*>/, "").replace(/<\/script>$/, "");
     try {
-      JSON.parse(inner);
+      var parsed = JSON.parse(inner);
       stats.jsonLd += 1;
+      if (parsed && parsed["@type"] === "WebPage" && parsed.dateModified) {
+        pageDates[pageUrl] = parsed.dateModified;
+      }
     } catch (error) {
       errors.push(rel + "：JSON-LD 解析失败 " + error.message);
     }
@@ -120,10 +124,17 @@ if (!fs.existsSync(sitemapPath)) {
   errors.push("缺少 sitemap.xml");
 } else {
   var sitemap = fs.readFileSync(sitemapPath, "utf8");
-  var locs = sitemap.match(/<loc>([^<]+)<\/loc>/g) || [];
+  var blocks = sitemap.match(/<url>[\s\S]*?<\/url>/g) || [];
   var seen = {};
-  locs.forEach(function (tag) {
-    var loc = tag.replace(/<\/?loc>/g, "");
+  var lastmodCounts = {};
+  blocks.forEach(function (block) {
+    var locTag = block.match(/<loc>([^<]+)<\/loc>/);
+    var lastTag = block.match(/<lastmod>([^<]+)<\/lastmod>/);
+    if (!locTag) {
+      errors.push("sitemap 有缺少 loc 的条目");
+      return;
+    }
+    var loc = locTag[1];
     if (seen[loc]) errors.push("sitemap 重复：" + loc);
     seen[loc] = true;
     if (loc.indexOf(SITE + "/") !== 0) {
@@ -132,10 +143,22 @@ if (!fs.existsSync(sitemapPath)) {
     }
     var urlPath = loc.slice(SITE.length);
     if (!pageUrls[urlPath]) errors.push("sitemap 地址没有对应页面：" + loc);
+    if (!lastTag || !/^\d{4}-\d{2}-\d{2}$/.test(lastTag[1])) {
+      errors.push("sitemap lastmod 缺失或格式不对：" + loc);
+    } else {
+      lastmodCounts[lastTag[1]] = (lastmodCounts[lastTag[1]] || 0) + 1;
+      if (pageDates[urlPath] && pageDates[urlPath] !== lastTag[1]) {
+        errors.push("lastmod 与页面 dateModified 不一致：" + loc +
+          "（sitemap " + lastTag[1] + "，页面 " + pageDates[urlPath] + "）");
+      }
+    }
   });
   Object.keys(pageUrls).forEach(function (pageUrl) {
     if (!seen[SITE + pageUrl]) errors.push("页面未进 sitemap：" + pageUrl);
   });
+  console.log("lastmod 分布：" + Object.keys(lastmodCounts).sort().map(function (date) {
+    return date + " × " + lastmodCounts[date];
+  }).join("，"));
 }
 
 if (!fs.existsSync(path.join(ROOT, "robots.txt"))) errors.push("缺少 robots.txt");
@@ -178,6 +201,18 @@ function dataChecks() {
     return;
   }
 
+  var datePattern = /^\d{4}-\d{2}-\d{2}$/;
+  function checkDate(value, label) {
+    if (value != null && !datePattern.test(value)) errors.push(label + " 的日期格式不对：" + value);
+  }
+
+  if (!datePattern.test(rig.dataDate || "")) errors.push("data/rig.json 的 dataDate 格式不对：" + rig.dataDate);
+  checkDate(rig.rules && rig.rules.updated, "data/rig.json rules");
+  Object.keys(rig.codecs || {}).forEach(function (id) { checkDate((rig.codecs[id] || {}).updated, "codecs." + id); });
+  (rig.scenes || []).forEach(function (scene) { checkDate(scene.updated, "scene " + scene.id); });
+  (rig.networks || []).forEach(function (net) { checkDate(net.updated, "network " + net.id); });
+  (rig.sources || []).forEach(function (source) { checkDate(source.updated, "source " + source.id); });
+
   var codecIds = Object.keys(rig.codecs || {});
   var sourceIds = {};
   (rig.sources || []).forEach(function (source) { sourceIds[source.id] = true; });
@@ -189,6 +224,7 @@ function dataChecks() {
   (rig.gpus || []).forEach(function (gpu) {
     if (gpus[gpu.id]) errors.push("data/rig.json 显卡 id 重复：" + gpu.id);
     gpus[gpu.id] = gpu;
+    checkDate(gpu.updated, "gpu " + gpu.id);
     (gpu.encode || []).forEach(function (codec) {
       if (codecIds.indexOf(codec) === -1) errors.push("显卡 " + gpu.id + " 引用了未知编码：" + codec);
     });
@@ -200,6 +236,7 @@ function dataChecks() {
   (rig.headsets || []).forEach(function (headset) {
     if (headsets[headset.id]) errors.push("data/rig.json 头显 id 重复：" + headset.id);
     headsets[headset.id] = headset;
+    checkDate(headset.updated, "headset " + headset.id);
     (headset.decode || []).forEach(function (codec) {
       if (codecIds.indexOf(codec) === -1) errors.push("头显 " + headset.id + " 引用了未知编码：" + codec);
     });
