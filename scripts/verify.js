@@ -33,6 +33,15 @@ function decodeEntities(value) {
   return value.replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, "<").replace(/&gt;/g, ">");
 }
 
+/* 与 build.js 的 esc() 保持同一套转义，用于匹配生成页里的属性值 */
+function escAttr(value) {
+  return String(value == null ? "" : value)
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;");
+}
+
 function resolveTarget(fromFile, raw) {
   var value = decodeEntities(raw).trim();
   if (!value) return null;
@@ -174,7 +183,7 @@ if (!fs.existsSync(sitemapPath)) {
     if (!generated.test(pageUrl) || !lastmodByUrl[pageUrl]) return;
     (rig.sources || []).forEach(function (source) {
       if (!source.updated) return;
-      var href = 'href="' + String(source.url).replace(/&/g, "&amp;").replace(/"/g, "&quot;") + '"';
+      var href = 'href="' + escAttr(source.url) + '"';
       if (pageHtml[pageUrl].indexOf(href) === -1) return;
       if (source.updated > lastmodByUrl[pageUrl]) {
         errors.push("页面列出了出处 " + source.id + "（更新于 " + source.updated + "），但 lastmod 仍是 " +
